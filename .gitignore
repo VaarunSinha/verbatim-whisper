@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+
+# Whisper weights, generated audio and cached encoder output
+models/
+data/audio/
+cache/
+
+# Learner sentences (W&I+LOCNESS) and anything that contains them: non-commercial licence, never commit
+data/learner/

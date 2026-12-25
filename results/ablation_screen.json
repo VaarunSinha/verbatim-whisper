@@ -1,0 +1,1298 @@
+{
+ "all heads, layer 0, self-attention": {
+  "toward_mistakes": 2.3090280457917185,
+  "hearing": -6.899502226255006
+ },
+ "all heads, layer 0, cross-attention": {
+  "toward_mistakes": 0.2097030348247948,
+  "hearing": -0.25425581965181543
+ },
+ "MuteMLP(layer=0, fraction=1.0)": {
+  "toward_mistakes": 0.4757027143819461,
+  "hearing": -2.041726483446028
+ },
+ "Head(layer=0, kind='attn', index=0)": {
+  "toward_mistakes": 0.06627312530245977,
+  "hearing": -0.23272729189031605
+ },
+ "Head(layer=0, kind='attn', index=1)": {
+  "toward_mistakes": -0.004668201630314783,
+  "hearing": -0.019406825924912496
+ },
+ "Head(layer=0, kind='attn', index=2)": {
+  "toward_mistakes": 0.08107000071969317,
+  "hearing": -0.22312852926552296
+ },
+ "Head(layer=0, kind='attn', index=3)": {
+  "toward_mistakes": 0.2360008447948423,
+  "hearing": -0.054835938124193184
+ },
+ "Head(layer=0, kind='attn', index=4)": {
+  "toward_mistakes": 0.2585605409824181,
+  "hearing": -0.5713825033356743
+ },
+ "Head(layer=0, kind='attn', index=5)": {
+  "toward_mistakes": 0.3654863037582894,
+  "hearing": -1.5037927993883686
+ },
+ "Head(layer=0, kind='attn', index=6)": {
+  "toward_mistakes": -0.0495170975724859,
+  "hearing": -0.12359335273504168
+ },
+ "Head(layer=0, kind='attn', index=7)": {
+  "toward_mistakes": 0.016121909022330794,
+  "hearing": 0.011493166287739776
+ },
+ "Head(layer=0, kind='attn', index=8)": {
+  "toward_mistakes": -0.0022304738975238436,
+  "hearing": -0.0016980206386909558
+ },
+ "Head(layer=0, kind='attn', index=9)": {
+  "toward_mistakes": -0.09794261741141508,
+  "hearing": -2.179541162525614
+ },
+ "Head(layer=0, kind='attn', index=10)": {
+  "toward_mistakes": 0.20607591544588377,
+  "hearing": -0.45148482049504945
+ },
+ "Head(layer=0, kind='attn', index=11)": {
+  "toward_mistakes": -0.008105932424466555,
+  "hearing": 0.026077725407151142
+ },
+ "Head(layer=0, kind='cross_attn', index=0)": {
+  "toward_mistakes": 0.0020243482043338368,
+  "hearing": 0.011912675988344112
+ },
+ "Head(layer=0, kind='cross_attn', index=1)": {
+  "toward_mistakes": -0.00026656894220300487,
+  "hearing": 0.006472006026242205
+ },
+ "Head(layer=0, kind='cross_attn', index=2)": {
+  "toward_mistakes": -0.0005758441984657914,
+  "hearing": -0.0031976455615625454
+ },
+ "Head(layer=0, kind='cross_attn', index=3)": {
+  "toward_mistakes": 0.002196348582704566,
+  "hearing": 0.011512279717458718
+ },
+ "Head(layer=0, kind='cross_attn', index=4)": {
+  "toward_mistakes": 0.0007359673165612257,
+  "hearing": 0.0021269725014763097
+ },
+ "Head(layer=0, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.00517992509735965,
+  "hearing": 0.008061935504277251
+ },
+ "Head(layer=0, kind='cross_attn', index=6)": {
+  "toward_mistakes": -0.013149755075574365,
+  "hearing": -0.027424517812000282
+ },
+ "Head(layer=0, kind='cross_attn', index=7)": {
+  "toward_mistakes": -0.0018343737141952587,
+  "hearing": 0.0012122431976928638
+ },
+ "Head(layer=0, kind='cross_attn', index=8)": {
+  "toward_mistakes": -0.003723927049173348,
+  "hearing": -0.0030107525073814756
+ },
+ "Head(layer=0, kind='cross_attn', index=9)": {
+  "toward_mistakes": 0.08431173405713466,
+  "hearing": -0.1732562544445191
+ },
+ "Head(layer=0, kind='cross_attn', index=10)": {
+  "toward_mistakes": 0.009469717947972356,
+  "hearing": -0.007583250395125418
+ },
+ "Head(layer=0, kind='cross_attn', index=11)": {
+  "toward_mistakes": -0.004533950032459266,
+  "hearing": -0.007655374084909461
+ },
+ "all heads, layer 1, self-attention": {
+  "toward_mistakes": 0.035501145654253996,
+  "hearing": 0.07415859401226133
+ },
+ "all heads, layer 1, cross-attention": {
+  "toward_mistakes": 0.029822008270356193,
+  "hearing": -0.2766077338407431
+ },
+ "MuteMLP(layer=1, fraction=1.0)": {
+  "toward_mistakes": 0.4197062589228149,
+  "hearing": -0.1026639404396219
+ },
+ "Head(layer=1, kind='attn', index=0)": {
+  "toward_mistakes": 0.0016602381236019426,
+  "hearing": -0.0028886012732982635
+ },
+ "Head(layer=1, kind='attn', index=1)": {
+  "toward_mistakes": 0.05970691910220527,
+  "hearing": -0.012560672851072319
+ },
+ "Head(layer=1, kind='attn', index=2)": {
+  "toward_mistakes": -0.0013362262398004532,
+  "hearing": 0.005532978930407495
+ },
+ "Head(layer=1, kind='attn', index=3)": {
+  "toward_mistakes": -0.0023152323232764616,
+  "hearing": 0.00245927025874515
+ },
+ "Head(layer=1, kind='attn', index=4)": {
+  "toward_mistakes": 0.002748635907967145,
+  "hearing": -0.013684626254769405
+ },
+ "Head(layer=1, kind='attn', index=5)": {
+  "toward_mistakes": 0.0008659801549373292,
+  "hearing": -0.0030483247505292965
+ },
+ "Head(layer=1, kind='attn', index=6)": {
+  "toward_mistakes": -0.01118254578775879,
+  "hearing": 0.0038280992044343876
+ },
+ "Head(layer=1, kind='attn', index=7)": {
+  "toward_mistakes": -0.002312140539288965,
+  "hearing": 0.0028966000924510737
+ },
+ "Head(layer=1, kind='attn', index=8)": {
+  "toward_mistakes": -0.0073337093409571175,
+  "hearing": -0.00758822282983207
+ },
+ "Head(layer=1, kind='attn', index=9)": {
+  "toward_mistakes": -0.01624870900478692,
+  "hearing": 0.004669446705116265
+ },
+ "Head(layer=1, kind='attn', index=10)": {
+  "toward_mistakes": -0.036059716716409174,
+  "hearing": 0.0935886756827431
+ },
+ "Head(layer=1, kind='attn', index=11)": {
+  "toward_mistakes": 0.0022642742842431396,
+  "hearing": -0.0024983322040901257
+ },
+ "Head(layer=1, kind='cross_attn', index=0)": {
+  "toward_mistakes": -0.01031149199439474,
+  "hearing": 0.006873944360349604
+ },
+ "Head(layer=1, kind='cross_attn', index=1)": {
+  "toward_mistakes": -0.0021314968665442358,
+  "hearing": -0.0004470911290903601
+ },
+ "Head(layer=1, kind='cross_attn', index=2)": {
+  "toward_mistakes": 0.024742833442157774,
+  "hearing": -0.20589822365177923
+ },
+ "Head(layer=1, kind='cross_attn', index=3)": {
+  "toward_mistakes": 0.004136371322803534,
+  "hearing": 0.010998831234044992
+ },
+ "Head(layer=1, kind='cross_attn', index=4)": {
+  "toward_mistakes": -0.0016984285579790814,
+  "hearing": 0.007703526980347597
+ },
+ "Head(layer=1, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.0006202924996623338,
+  "hearing": -0.008264238842659033
+ },
+ "Head(layer=1, kind='cross_attn', index=6)": {
+  "toward_mistakes": -0.003788815604316209,
+  "hearing": -0.12256024446752267
+ },
+ "Head(layer=1, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.0024913232773533522,
+  "hearing": 0.008716394296951258
+ },
+ "Head(layer=1, kind='cross_attn', index=8)": {
+  "toward_mistakes": 0.000161643864379446,
+  "hearing": -0.0036381572071038093
+ },
+ "Head(layer=1, kind='cross_attn', index=9)": {
+  "toward_mistakes": -0.005445054628782753,
+  "hearing": 0.01817680584887693
+ },
+ "Head(layer=1, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.0010625546177234213,
+  "hearing": 7.294532325552439e-05
+ },
+ "Head(layer=1, kind='cross_attn', index=11)": {
+  "toward_mistakes": -0.000793589692976937,
+  "hearing": 0.0020174150251683898
+ },
+ "all heads, layer 2, self-attention": {
+  "toward_mistakes": 0.10670739246739291,
+  "hearing": -0.5979624034629927
+ },
+ "all heads, layer 2, cross-attention": {
+  "toward_mistakes": 0.056800457545452154,
+  "hearing": 0.013750050837795236
+ },
+ "MuteMLP(layer=2, fraction=1.0)": {
+  "toward_mistakes": 0.10165128422280167,
+  "hearing": -0.11230137633780668
+ },
+ "Head(layer=2, kind='attn', index=0)": {
+  "toward_mistakes": -0.003285065086351846,
+  "hearing": 0.010557813983825604
+ },
+ "Head(layer=2, kind='attn', index=1)": {
+  "toward_mistakes": -0.005492448185881127,
+  "hearing": -0.004212676857908271
+ },
+ "Head(layer=2, kind='attn', index=2)": {
+  "toward_mistakes": -0.005463332144751032,
+  "hearing": 0.004251061007381374
+ },
+ "Head(layer=2, kind='attn', index=3)": {
+  "toward_mistakes": -0.0010968721989135233,
+  "hearing": 0.0007919311109523264
+ },
+ "Head(layer=2, kind='attn', index=4)": {
+  "toward_mistakes": -0.0022997005532188197,
+  "hearing": -0.006502020069294012
+ },
+ "Head(layer=2, kind='attn', index=5)": {
+  "toward_mistakes": -0.0033873621788296226,
+  "hearing": 0.006581900434361465
+ },
+ "Head(layer=2, kind='attn', index=6)": {
+  "toward_mistakes": 0.07846972698138766,
+  "hearing": -0.20032922737300307
+ },
+ "Head(layer=2, kind='attn', index=7)": {
+  "toward_mistakes": -0.003138753688998186,
+  "hearing": -0.004811023258500136
+ },
+ "Head(layer=2, kind='attn', index=8)": {
+  "toward_mistakes": -0.009067190397117564,
+  "hearing": -0.016590892647703193
+ },
+ "Head(layer=2, kind='attn', index=9)": {
+  "toward_mistakes": -0.0081827203846645,
+  "hearing": -0.006963509031467474
+ },
+ "Head(layer=2, kind='attn', index=10)": {
+  "toward_mistakes": -0.0037351917061543283,
+  "hearing": 0.002392212135924332
+ },
+ "Head(layer=2, kind='attn', index=11)": {
+  "toward_mistakes": 0.004682781381739165,
+  "hearing": -0.054850682202311596
+ },
+ "Head(layer=2, kind='cross_attn', index=0)": {
+  "toward_mistakes": 0.006486971345212034,
+  "hearing": -0.0010818698339987165
+ },
+ "Head(layer=2, kind='cross_attn', index=1)": {
+  "toward_mistakes": 0.0038653291347947594,
+  "hearing": -0.005671091170774467
+ },
+ "Head(layer=2, kind='cross_attn', index=2)": {
+  "toward_mistakes": 0.016040113444129034,
+  "hearing": 0.008978549184071483
+ },
+ "Head(layer=2, kind='cross_attn', index=3)": {
+  "toward_mistakes": -0.00014561042189598083,
+  "hearing": 0.003836057666275039
+ },
+ "Head(layer=2, kind='cross_attn', index=4)": {
+  "toward_mistakes": 0.0014753362370854006,
+  "hearing": 0.011309304585060076
+ },
+ "Head(layer=2, kind='cross_attn', index=5)": {
+  "toward_mistakes": 0.006491838230026747,
+  "hearing": 0.008940733141369783
+ },
+ "Head(layer=2, kind='cross_attn', index=6)": {
+  "toward_mistakes": 0.010508999228477034,
+  "hearing": -0.025486593445141814
+ },
+ "Head(layer=2, kind='cross_attn', index=7)": {
+  "toward_mistakes": -0.0008912291377782822,
+  "hearing": 0.003167706438237161
+ },
+ "Head(layer=2, kind='cross_attn', index=8)": {
+  "toward_mistakes": -0.0036620667411222385,
+  "hearing": 0.004514986856116288
+ },
+ "Head(layer=2, kind='cross_attn', index=9)": {
+  "toward_mistakes": 0.0018327784621048337,
+  "hearing": 0.004889567900035807
+ },
+ "Head(layer=2, kind='cross_attn', index=10)": {
+  "toward_mistakes": 0.013269668031069326,
+  "hearing": -0.008676275403963096
+ },
+ "Head(layer=2, kind='cross_attn', index=11)": {
+  "toward_mistakes": -0.0011367770946688616,
+  "hearing": 0.00847090387509919
+ },
+ "all heads, layer 3, self-attention": {
+  "toward_mistakes": 0.07953025586903095,
+  "hearing": -0.06109533189899352
+ },
+ "all heads, layer 3, cross-attention": {
+  "toward_mistakes": -0.05644656738473408,
+  "hearing": -0.3404693092323008
+ },
+ "MuteMLP(layer=3, fraction=1.0)": {
+  "toward_mistakes": 0.06818106811907576,
+  "hearing": 0.09386071604159163
+ },
+ "Head(layer=3, kind='attn', index=0)": {
+  "toward_mistakes": 4.178161422396798e-05,
+  "hearing": 7.842025823112664e-05
+ },
+ "Head(layer=3, kind='attn', index=1)": {
+  "toward_mistakes": 0.041477817835078756,
+  "hearing": -0.021104986261989644
+ },
+ "Head(layer=3, kind='attn', index=2)": {
+  "toward_mistakes": -0.0022106131331791623,
+  "hearing": -0.008086743661098517
+ },
+ "Head(layer=3, kind='attn', index=3)": {
+  "toward_mistakes": -0.0027158821208614903,
+  "hearing": 0.005085499957204753
+ },
+ "Head(layer=3, kind='attn', index=4)": {
+  "toward_mistakes": -0.01985815664132451,
+  "hearing": -0.002729662590556181
+ },
+ "Head(layer=3, kind='attn', index=5)": {
+  "toward_mistakes": 0.004569346913032568,
+  "hearing": -0.004683620192937887
+ },
+ "Head(layer=3, kind='attn', index=6)": {
+  "toward_mistakes": 0.02404302710460282,
+  "hearing": -0.013988122137056358
+ },
+ "Head(layer=3, kind='attn', index=7)": {
+  "toward_mistakes": -0.009832178966866945,
+  "hearing": -0.002608678821059307
+ },
+ "Head(layer=3, kind='attn', index=8)": {
+  "toward_mistakes": -0.005957242929273576,
+  "hearing": -0.0064250930315914445
+ },
+ "Head(layer=3, kind='attn', index=9)": {
+  "toward_mistakes": -0.005728130332298242,
+  "hearing": 0.020235093310476238
+ },
+ "Head(layer=3, kind='attn', index=10)": {
+  "toward_mistakes": 0.0037960559129710525,
+  "hearing": -0.003988792498906157
+ },
+ "Head(layer=3, kind='attn', index=11)": {
+  "toward_mistakes": -0.007059215257565032,
+  "hearing": -0.010939221001334154
+ },
+ "Head(layer=3, kind='cross_attn', index=0)": {
+  "toward_mistakes": 8.299429383518131e-05,
+  "hearing": 3.903255694392982e-05
+ },
+ "Head(layer=3, kind='cross_attn', index=1)": {
+  "toward_mistakes": 0.0008131667143764787,
+  "hearing": -0.003951083868741989
+ },
+ "Head(layer=3, kind='cross_attn', index=2)": {
+  "toward_mistakes": -0.01640348405473757,
+  "hearing": 0.02545557315978808
+ },
+ "Head(layer=3, kind='cross_attn', index=3)": {
+  "toward_mistakes": -0.010310875872771241,
+  "hearing": 0.002344768080447146
+ },
+ "Head(layer=3, kind='cross_attn', index=4)": {
+  "toward_mistakes": 0.005908913082546707,
+  "hearing": -0.015561353829171232
+ },
+ "Head(layer=3, kind='cross_attn', index=5)": {
+  "toward_mistakes": 0.00705534654359008,
+  "hearing": -0.00590073627730181
+ },
+ "Head(layer=3, kind='cross_attn', index=6)": {
+  "toward_mistakes": -0.044443156570196596,
+  "hearing": -0.016247750570376418
+ },
+ "Head(layer=3, kind='cross_attn', index=7)": {
+  "toward_mistakes": -0.04329282045364424,
+  "hearing": -0.29770707918538
+ },
+ "Head(layer=3, kind='cross_attn', index=8)": {
+  "toward_mistakes": 0.0003316369321613166,
+  "hearing": 0.00026348233222961426
+ },
+ "Head(layer=3, kind='cross_attn', index=9)": {
+  "toward_mistakes": 0.0014048028323383477,
+  "hearing": 0.0026159543130130913
+ },
+ "Head(layer=3, kind='cross_attn', index=10)": {
+  "toward_mistakes": 0.017098867437905785,
+  "hearing": -0.0020349238895702726
+ },
+ "Head(layer=3, kind='cross_attn', index=11)": {
+  "toward_mistakes": 0.0002730292164616621,
+  "hearing": -1.7665947477318866e-05
+ },
+ "all heads, layer 4, self-attention": {
+  "toward_mistakes": 0.057078050242529876,
+  "hearing": -0.08468716012106992
+ },
+ "all heads, layer 4, cross-attention": {
+  "toward_mistakes": 0.011976358998152747,
+  "hearing": -0.2970468225992384
+ },
+ "MuteMLP(layer=4, fraction=1.0)": {
+  "toward_mistakes": 1.0616924595087767,
+  "hearing": -0.6694782130006285
+ },
+ "Head(layer=4, kind='attn', index=0)": {
+  "toward_mistakes": 0.01647437425951148,
+  "hearing": -0.01569831557571799
+ },
+ "Head(layer=4, kind='attn', index=1)": {
+  "toward_mistakes": 0.007184344447321411,
+  "hearing": -0.03329398607214262
+ },
+ "Head(layer=4, kind='attn', index=2)": {
+  "toward_mistakes": -0.0044408968339366695,
+  "hearing": 0.006244626517097451
+ },
+ "Head(layer=4, kind='attn', index=3)": {
+  "toward_mistakes": 0.04119354610641768,
+  "hearing": 0.015767267594735124
+ },
+ "Head(layer=4, kind='attn', index=4)": {
+  "toward_mistakes": -1.4236817757140585e-05,
+  "hearing": -0.02696776679820534
+ },
+ "Head(layer=4, kind='attn', index=5)": {
+  "toward_mistakes": -0.009164711667431824,
+  "hearing": -0.011551299856768615
+ },
+ "Head(layer=4, kind='attn', index=6)": {
+  "toward_mistakes": -0.0009457220633826147,
+  "hearing": -0.008947571118672393
+ },
+ "Head(layer=4, kind='attn', index=7)": {
+  "toward_mistakes": -0.014013915012279998,
+  "hearing": 0.019539316081337965
+ },
+ "Head(layer=4, kind='attn', index=8)": {
+  "toward_mistakes": 0.0023056695030794216,
+  "hearing": -0.0012259537147150112
+ },
+ "Head(layer=4, kind='attn', index=9)": {
+  "toward_mistakes": 0.005289859862791069,
+  "hearing": -0.00018923750354193913
+ },
+ "Head(layer=4, kind='attn', index=10)": {
+  "toward_mistakes": -0.0026848254104456792,
+  "hearing": -0.0033036954700937926
+ },
+ "Head(layer=4, kind='attn', index=11)": {
+  "toward_mistakes": 0.0038574565615916434,
+  "hearing": -0.011648895425929062
+ },
+ "Head(layer=4, kind='cross_attn', index=0)": {
+  "toward_mistakes": -0.00425192962090204,
+  "hearing": 0.0014204192492703882
+ },
+ "Head(layer=4, kind='cross_attn', index=1)": {
+  "toward_mistakes": 0.005900209562645475,
+  "hearing": -0.3507467355165206
+ },
+ "Head(layer=4, kind='cross_attn', index=2)": {
+  "toward_mistakes": 0.0006032844798427028,
+  "hearing": 0.0007948521524676622
+ },
+ "Head(layer=4, kind='cross_attn', index=3)": {
+  "toward_mistakes": -0.012934670473138343,
+  "hearing": 0.00651016769309809
+ },
+ "Head(layer=4, kind='cross_attn', index=4)": {
+  "toward_mistakes": 0.018087381703985717,
+  "hearing": 0.02120977929896828
+ },
+ "Head(layer=4, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.0007530384593543715,
+  "hearing": -0.004913184377882018
+ },
+ "Head(layer=4, kind='cross_attn', index=6)": {
+  "toward_mistakes": 0.002287904421488296,
+  "hearing": 0.0012185788816880816
+ },
+ "Head(layer=4, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.005206459926234253,
+  "hearing": -0.004094371365176208
+ },
+ "Head(layer=4, kind='cross_attn', index=8)": {
+  "toward_mistakes": -0.0007283079127473613,
+  "hearing": -0.02159315389063554
+ },
+ "Head(layer=4, kind='cross_attn', index=9)": {
+  "toward_mistakes": -0.00026982608768655325,
+  "hearing": 0.00042823370960043405
+ },
+ "Head(layer=4, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.0012011588033704612,
+  "hearing": 0.0038091049840058844
+ },
+ "Head(layer=4, kind='cross_attn', index=11)": {
+  "toward_mistakes": 0.0016321790301137007,
+  "hearing": -0.010059841598073938
+ },
+ "all heads, layer 5, self-attention": {
+  "toward_mistakes": 0.06665892692075781,
+  "hearing": 0.009632043954399983
+ },
+ "all heads, layer 5, cross-attention": {
+  "toward_mistakes": 0.017932912334799767,
+  "hearing": -0.26867099209792045
+ },
+ "MuteMLP(layer=5, fraction=1.0)": {
+  "toward_mistakes": 0.10825664901898957,
+  "hearing": 0.07052436905602644
+ },
+ "Head(layer=5, kind='attn', index=0)": {
+  "toward_mistakes": 0.028861955429116293,
+  "hearing": -0.034285412273472815
+ },
+ "Head(layer=5, kind='attn', index=1)": {
+  "toward_mistakes": -0.003011594836911158,
+  "hearing": -0.01639204948312667
+ },
+ "Head(layer=5, kind='attn', index=2)": {
+  "toward_mistakes": -0.00854775599307489,
+  "hearing": 0.030446783122088483
+ },
+ "Head(layer=5, kind='attn', index=3)": {
+  "toward_mistakes": 0.005753667611215096,
+  "hearing": -0.0010452073895264036
+ },
+ "Head(layer=5, kind='attn', index=4)": {
+  "toward_mistakes": -0.004437237357099999,
+  "hearing": 0.0004158738172721499
+ },
+ "Head(layer=5, kind='attn', index=5)": {
+  "toward_mistakes": 0.03551290660268691,
+  "hearing": 0.013237329613831506
+ },
+ "Head(layer=5, kind='attn', index=6)": {
+  "toward_mistakes": 0.0011369606686963962,
+  "hearing": 0.0003744566606149746
+ },
+ "Head(layer=5, kind='attn', index=7)": {
+  "toward_mistakes": -0.003414178474081986,
+  "hearing": 0.005067696587906845
+ },
+ "Head(layer=5, kind='attn', index=8)": {
+  "toward_mistakes": -3.803335130214691e-05,
+  "hearing": 0.0033565074619321678
+ },
+ "Head(layer=5, kind='attn', index=9)": {
+  "toward_mistakes": 0.005881869751545921,
+  "hearing": -0.0023497949457826905
+ },
+ "Head(layer=5, kind='attn', index=10)": {
+  "toward_mistakes": 0.0038240243577289945,
+  "hearing": 0.0010967558870715877
+ },
+ "Head(layer=5, kind='attn', index=11)": {
+  "toward_mistakes": 0.0005349885258407738,
+  "hearing": -0.0013494106630478342
+ },
+ "Head(layer=5, kind='cross_attn', index=0)": {
+  "toward_mistakes": 0.023985660324493896,
+  "hearing": -0.0979917235672465
+ },
+ "Head(layer=5, kind='cross_attn', index=1)": {
+  "toward_mistakes": 0.0014045702086553646,
+  "hearing": -0.018684463368521698
+ },
+ "Head(layer=5, kind='cross_attn', index=2)": {
+  "toward_mistakes": -0.005333749163482171,
+  "hearing": -0.022564809562431343
+ },
+ "Head(layer=5, kind='cross_attn', index=3)": {
+  "toward_mistakes": 0.004652490425440359,
+  "hearing": -0.06578983676930239
+ },
+ "Head(layer=5, kind='cross_attn', index=4)": {
+  "toward_mistakes": -0.0011443781356019755,
+  "hearing": -0.020415621085299485
+ },
+ "Head(layer=5, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.001740974063675349,
+  "hearing": 0.0006643929001368676
+ },
+ "Head(layer=5, kind='cross_attn', index=6)": {
+  "toward_mistakes": -0.00016022597749998368,
+  "hearing": 0.0058205073906316684
+ },
+ "Head(layer=5, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.0009335262907872455,
+  "hearing": 0.0011056628492154275
+ },
+ "Head(layer=5, kind='cross_attn', index=8)": {
+  "toward_mistakes": 0.0031795996344752275,
+  "hearing": -0.02167294443481449
+ },
+ "Head(layer=5, kind='cross_attn', index=9)": {
+  "toward_mistakes": 0.004365044128562978,
+  "hearing": -0.022225847881700567
+ },
+ "Head(layer=5, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.001313675194979158,
+  "hearing": -0.03450385274158574
+ },
+ "Head(layer=5, kind='cross_attn', index=11)": {
+  "toward_mistakes": -0.005766392788953745,
+  "hearing": -0.0014040381130238089
+ },
+ "all heads, layer 6, self-attention": {
+  "toward_mistakes": 0.055925183619061514,
+  "hearing": 0.015886053235995234
+ },
+ "all heads, layer 6, cross-attention": {
+  "toward_mistakes": 0.0026090374837313135,
+  "hearing": -0.16891115262276557
+ },
+ "MuteMLP(layer=6, fraction=1.0)": {
+  "toward_mistakes": 0.21690126632650664,
+  "hearing": 0.226674727681611
+ },
+ "Head(layer=6, kind='attn', index=0)": {
+  "toward_mistakes": -0.005149035197165475,
+  "hearing": -0.026635127142071724
+ },
+ "Head(layer=6, kind='attn', index=1)": {
+  "toward_mistakes": -0.001820289633340355,
+  "hearing": -0.0072888485673408
+ },
+ "Head(layer=6, kind='attn', index=2)": {
+  "toward_mistakes": 0.0024261940270662308,
+  "hearing": 0.01038129151695344
+ },
+ "Head(layer=6, kind='attn', index=3)": {
+  "toward_mistakes": 0.0005046243054991351,
+  "hearing": -0.004875891945427924
+ },
+ "Head(layer=6, kind='attn', index=4)": {
+  "toward_mistakes": -0.012306366322769158,
+  "hearing": -0.018617420353822745
+ },
+ "Head(layer=6, kind='attn', index=5)": {
+  "toward_mistakes": 0.009636027117569945,
+  "hearing": -0.010187168088223508
+ },
+ "Head(layer=6, kind='attn', index=6)": {
+  "toward_mistakes": 3.785350256491071e-05,
+  "hearing": -0.023596422953738205
+ },
+ "Head(layer=6, kind='attn', index=7)": {
+  "toward_mistakes": 0.04153284244239286,
+  "hearing": 0.0568763247380657
+ },
+ "Head(layer=6, kind='attn', index=8)": {
+  "toward_mistakes": 0.003515119767850905,
+  "hearing": -0.008019099218977033
+ },
+ "Head(layer=6, kind='attn', index=9)": {
+  "toward_mistakes": 0.0013683680444955826,
+  "hearing": 0.018757278099656105
+ },
+ "Head(layer=6, kind='attn', index=10)": {
+  "toward_mistakes": -4.1605697737701064e-05,
+  "hearing": 0.011552790800730683
+ },
+ "Head(layer=6, kind='attn', index=11)": {
+  "toward_mistakes": 0.012344123381707206,
+  "hearing": 0.010375110432505608
+ },
+ "Head(layer=6, kind='cross_attn', index=0)": {
+  "toward_mistakes": 0.00783746751646186,
+  "hearing": -0.009999791988067663
+ },
+ "Head(layer=6, kind='cross_attn', index=1)": {
+  "toward_mistakes": -0.00014040143125626514,
+  "hearing": -0.0011739972978830338
+ },
+ "Head(layer=6, kind='cross_attn', index=2)": {
+  "toward_mistakes": -0.010383371884624903,
+  "hearing": -0.023765040147634586
+ },
+ "Head(layer=6, kind='cross_attn', index=3)": {
+  "toward_mistakes": 0.017045224292409955,
+  "hearing": 0.040372238804897265
+ },
+ "Head(layer=6, kind='cross_attn', index=4)": {
+  "toward_mistakes": -0.004848287544317209,
+  "hearing": 0.01156385801732629
+ },
+ "Head(layer=6, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.00172431270281459,
+  "hearing": 0.0016534825166063527
+ },
+ "Head(layer=6, kind='cross_attn', index=6)": {
+  "toward_mistakes": -0.0111120105203657,
+  "hearing": -0.09148281585011198
+ },
+ "Head(layer=6, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.002065699133607879,
+  "hearing": -0.14603983114163022
+ },
+ "Head(layer=6, kind='cross_attn', index=8)": {
+  "toward_mistakes": 0.0005791193495197078,
+  "hearing": -0.005590718032585151
+ },
+ "Head(layer=6, kind='cross_attn', index=9)": {
+  "toward_mistakes": 0.008533857762813124,
+  "hearing": 0.020845914052592285
+ },
+ "Head(layer=6, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.011941594175166603,
+  "hearing": 0.010235967942409552
+ },
+ "Head(layer=6, kind='cross_attn', index=11)": {
+  "toward_mistakes": 0.0018738299194311914,
+  "hearing": 0.038350370816059076
+ },
+ "all heads, layer 7, self-attention": {
+  "toward_mistakes": 0.054695074136058786,
+  "hearing": 0.007848851589693062
+ },
+ "all heads, layer 7, cross-attention": {
+  "toward_mistakes": -0.1499414737853746,
+  "hearing": -0.5491452974577742
+ },
+ "MuteMLP(layer=7, fraction=1.0)": {
+  "toward_mistakes": 0.20240122017761086,
+  "hearing": 0.5749697381009655
+ },
+ "Head(layer=7, kind='attn', index=0)": {
+  "toward_mistakes": -0.006088826805353609,
+  "hearing": 0.005878241111834548
+ },
+ "Head(layer=7, kind='attn', index=1)": {
+  "toward_mistakes": -0.0020873813579487255,
+  "hearing": -0.010944386530252537
+ },
+ "Head(layer=7, kind='attn', index=2)": {
+  "toward_mistakes": 0.006428640749718717,
+  "hearing": -0.007203867038090728
+ },
+ "Head(layer=7, kind='attn', index=3)": {
+  "toward_mistakes": 0.0027014000548253314,
+  "hearing": 0.0010059393114518755
+ },
+ "Head(layer=7, kind='attn', index=4)": {
+  "toward_mistakes": 0.011637184768914732,
+  "hearing": -0.00010791213976002467
+ },
+ "Head(layer=7, kind='attn', index=5)": {
+  "toward_mistakes": 0.023944842318693205,
+  "hearing": 0.010301546090179414
+ },
+ "Head(layer=7, kind='attn', index=6)": {
+  "toward_mistakes": 0.008734227468569777,
+  "hearing": 0.03883559960458083
+ },
+ "Head(layer=7, kind='attn', index=7)": {
+  "toward_mistakes": -0.0002830318278737032,
+  "hearing": 0.0014312689503030995
+ },
+ "Head(layer=7, kind='attn', index=8)": {
+  "toward_mistakes": -0.010415319767263398,
+  "hearing": 0.007627637022071809
+ },
+ "Head(layer=7, kind='attn', index=9)": {
+  "toward_mistakes": 0.009842712432146072,
+  "hearing": -0.0362549800839691
+ },
+ "Head(layer=7, kind='attn', index=10)": {
+  "toward_mistakes": 0.007632803378832875,
+  "hearing": -0.009313043827811285
+ },
+ "Head(layer=7, kind='attn', index=11)": {
+  "toward_mistakes": 0.005012213976846702,
+  "hearing": 0.011973296395606958
+ },
+ "Head(layer=7, kind='cross_attn', index=0)": {
+  "toward_mistakes": 0.01737403869628862,
+  "hearing": 0.011664812763531707
+ },
+ "Head(layer=7, kind='cross_attn', index=1)": {
+  "toward_mistakes": 0.007045004723800208,
+  "hearing": 0.005261698323820063
+ },
+ "Head(layer=7, kind='cross_attn', index=2)": {
+  "toward_mistakes": 0.011768324714568124,
+  "hearing": -0.004630548879504204
+ },
+ "Head(layer=7, kind='cross_attn', index=3)": {
+  "toward_mistakes": -0.01470734820597741,
+  "hearing": -0.0899751979029837
+ },
+ "Head(layer=7, kind='cross_attn', index=4)": {
+  "toward_mistakes": -0.08976088112427139,
+  "hearing": -0.3944965930034714
+ },
+ "Head(layer=7, kind='cross_attn', index=5)": {
+  "toward_mistakes": 0.004775785323646087,
+  "hearing": -0.01438054318229387
+ },
+ "Head(layer=7, kind='cross_attn', index=6)": {
+  "toward_mistakes": 0.0015309502681088993,
+  "hearing": -0.005159705877303189
+ },
+ "Head(layer=7, kind='cross_attn', index=7)": {
+  "toward_mistakes": -0.0566514008161092,
+  "hearing": 0.06087066336638447
+ },
+ "Head(layer=7, kind='cross_attn', index=8)": {
+  "toward_mistakes": 0.00738435383472158,
+  "hearing": -0.013596048992541299
+ },
+ "Head(layer=7, kind='cross_attn', index=9)": {
+  "toward_mistakes": -0.006047432000438668,
+  "hearing": -0.011219038938482306
+ },
+ "Head(layer=7, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.007989125740196723,
+  "hearing": -0.027613534488611258
+ },
+ "Head(layer=7, kind='cross_attn', index=11)": {
+  "toward_mistakes": -0.01596603045860956,
+  "hearing": 0.03818548636303998
+ },
+ "all heads, layer 8, self-attention": {
+  "toward_mistakes": 0.04401567143698504,
+  "hearing": 0.03242162759933276
+ },
+ "all heads, layer 8, cross-attention": {
+  "toward_mistakes": -0.04129944576157474,
+  "hearing": -0.5548038234313326
+ },
+ "MuteMLP(layer=8, fraction=1.0)": {
+  "toward_mistakes": -0.16550673151181883,
+  "hearing": 0.36503113702767465
+ },
+ "Head(layer=8, kind='attn', index=0)": {
+  "toward_mistakes": 0.015456630951828032,
+  "hearing": -0.024666513833734527
+ },
+ "Head(layer=8, kind='attn', index=1)": {
+  "toward_mistakes": -0.0015283727811441494,
+  "hearing": -0.0003029724789991306
+ },
+ "Head(layer=8, kind='attn', index=2)": {
+  "toward_mistakes": -0.008965328335762912,
+  "hearing": -0.036420577102236784
+ },
+ "Head(layer=8, kind='attn', index=3)": {
+  "toward_mistakes": -0.005316743213269692,
+  "hearing": 0.00981959969633106
+ },
+ "Head(layer=8, kind='attn', index=4)": {
+  "toward_mistakes": 0.0005383346643705877,
+  "hearing": -0.00028130867414954963
+ },
+ "Head(layer=8, kind='attn', index=5)": {
+  "toward_mistakes": 0.01784400766094496,
+  "hearing": 0.0019349451694230524
+ },
+ "Head(layer=8, kind='attn', index=6)": {
+  "toward_mistakes": -0.0020244632744130797,
+  "hearing": 0.004391360820996226
+ },
+ "Head(layer=8, kind='attn', index=7)": {
+  "toward_mistakes": -0.009625077247620517,
+  "hearing": 0.009536675280995333
+ },
+ "Head(layer=8, kind='attn', index=8)": {
+  "toward_mistakes": 0.03399293166067796,
+  "hearing": 0.030361677623457872
+ },
+ "Head(layer=8, kind='attn', index=9)": {
+  "toward_mistakes": -0.004706683465176109,
+  "hearing": -0.003046511982877753
+ },
+ "Head(layer=8, kind='attn', index=10)": {
+  "toward_mistakes": -0.0003046393394474656,
+  "hearing": 0.014354152811898224
+ },
+ "Head(layer=8, kind='attn', index=11)": {
+  "toward_mistakes": 0.008069376357727531,
+  "hearing": 0.022120187886886633
+ },
+ "Head(layer=8, kind='cross_attn', index=0)": {
+  "toward_mistakes": -0.028602349675364458,
+  "hearing": 0.024659528086583116
+ },
+ "Head(layer=8, kind='cross_attn', index=1)": {
+  "toward_mistakes": 0.006330713008840583,
+  "hearing": -0.08203535009589391
+ },
+ "Head(layer=8, kind='cross_attn', index=2)": {
+  "toward_mistakes": -0.01404409296810627,
+  "hearing": 0.1418706275936632
+ },
+ "Head(layer=8, kind='cross_attn', index=3)": {
+  "toward_mistakes": -0.002496651477283951,
+  "hearing": -0.025734368297789523
+ },
+ "Head(layer=8, kind='cross_attn', index=4)": {
+  "toward_mistakes": -0.02964418174492023,
+  "hearing": -0.22654065862297923
+ },
+ "Head(layer=8, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.03074706759717749,
+  "hearing": -0.322156839900547
+ },
+ "Head(layer=8, kind='cross_attn', index=6)": {
+  "toward_mistakes": 0.006252641893095046,
+  "hearing": 0.0005548567407664962
+ },
+ "Head(layer=8, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.012367274819148566,
+  "hearing": 0.0009547072566222781
+ },
+ "Head(layer=8, kind='cross_attn', index=8)": {
+  "toward_mistakes": 0.018820078008704666,
+  "hearing": 0.022754848831229246
+ },
+ "Head(layer=8, kind='cross_attn', index=9)": {
+  "toward_mistakes": 0.026464605496988813,
+  "hearing": 0.03301527351141065
+ },
+ "Head(layer=8, kind='cross_attn', index=10)": {
+  "toward_mistakes": 0.009701131946510344,
+  "hearing": -0.004693113267421722
+ },
+ "Head(layer=8, kind='cross_attn', index=11)": {
+  "toward_mistakes": 0.017613735877805237,
+  "hearing": -0.06356302524606416
+ },
+ "all heads, layer 9, self-attention": {
+  "toward_mistakes": -0.05178539330760623,
+  "hearing": 0.06223771431379799
+ },
+ "all heads, layer 9, cross-attention": {
+  "toward_mistakes": -0.3484574763311281,
+  "hearing": -1.4739074533184366
+ },
+ "MuteMLP(layer=9, fraction=1.0)": {
+  "toward_mistakes": 0.7695070192631741,
+  "hearing": 0.23615516411761472
+ },
+ "Head(layer=9, kind='attn', index=0)": {
+  "toward_mistakes": -0.0303755744049945,
+  "hearing": 0.009630738654069937
+ },
+ "Head(layer=9, kind='attn', index=1)": {
+  "toward_mistakes": -0.0007865648302769479,
+  "hearing": -0.0064284855292902066
+ },
+ "Head(layer=9, kind='attn', index=2)": {
+  "toward_mistakes": -0.00085519336991835,
+  "hearing": 0.0009053755137662378
+ },
+ "Head(layer=9, kind='attn', index=3)": {
+  "toward_mistakes": 0.03045221149093491,
+  "hearing": 0.01769995337559127
+ },
+ "Head(layer=9, kind='attn', index=4)": {
+  "toward_mistakes": 0.003027631383802909,
+  "hearing": -0.005655609692136743
+ },
+ "Head(layer=9, kind='attn', index=5)": {
+  "toward_mistakes": -0.009353375476268244,
+  "hearing": 0.01257174110247039
+ },
+ "Head(layer=9, kind='attn', index=6)": {
+  "toward_mistakes": -0.01192856186793989,
+  "hearing": -0.011072778246468573
+ },
+ "Head(layer=9, kind='attn', index=7)": {
+  "toward_mistakes": -0.027589063677523118,
+  "hearing": 0.01934939374526312
+ },
+ "Head(layer=9, kind='attn', index=8)": {
+  "toward_mistakes": 0.003483529099159277,
+  "hearing": -0.0010775656749801854
+ },
+ "Head(layer=9, kind='attn', index=9)": {
+  "toward_mistakes": 0.0027695867336459123,
+  "hearing": 0.015237078691522576
+ },
+ "Head(layer=9, kind='attn', index=10)": {
+  "toward_mistakes": -0.0063979754017458035,
+  "hearing": 0.011445792598856919
+ },
+ "Head(layer=9, kind='attn', index=11)": {
+  "toward_mistakes": -0.0061113445295228885,
+  "hearing": -0.0014504881368742062
+ },
+ "Head(layer=9, kind='cross_attn', index=0)": {
+  "toward_mistakes": -0.05979145111309192,
+  "hearing": -0.12536275428202348
+ },
+ "Head(layer=9, kind='cross_attn', index=1)": {
+  "toward_mistakes": -0.009115709198845856,
+  "hearing": 0.0001438607772188405
+ },
+ "Head(layer=9, kind='cross_attn', index=2)": {
+  "toward_mistakes": 0.04492460832827572,
+  "hearing": -0.3841174412518731
+ },
+ "Head(layer=9, kind='cross_attn', index=3)": {
+  "toward_mistakes": -0.021180392139487747,
+  "hearing": 0.0246764827105741
+ },
+ "Head(layer=9, kind='cross_attn', index=4)": {
+  "toward_mistakes": -0.10410364324020094,
+  "hearing": -0.31289391737017347
+ },
+ "Head(layer=9, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.009667321004801721,
+  "hearing": 0.0016675138225163977
+ },
+ "Head(layer=9, kind='cross_attn', index=6)": {
+  "toward_mistakes": 0.059892759347954794,
+  "hearing": 0.016872881808215112
+ },
+ "Head(layer=9, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.005665171270569314,
+  "hearing": -0.00016191291312406264
+ },
+ "Head(layer=9, kind='cross_attn', index=8)": {
+  "toward_mistakes": -0.05262187744180391,
+  "hearing": -0.08214548685484413
+ },
+ "Head(layer=9, kind='cross_attn', index=9)": {
+  "toward_mistakes": -0.06478334921929552,
+  "hearing": -0.4386776052415371
+ },
+ "Head(layer=9, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.11484555382695483,
+  "hearing": -0.1319642909285097
+ },
+ "Head(layer=9, kind='cross_attn', index=11)": {
+  "toward_mistakes": 0.01251832582056478,
+  "hearing": 0.029080017780263923
+ },
+ "all heads, layer 10, self-attention": {
+  "toward_mistakes": -0.0634426269680266,
+  "hearing": -0.0008631193389492253
+ },
+ "all heads, layer 10, cross-attention": {
+  "toward_mistakes": -0.8596667386591439,
+  "hearing": -0.37720102278722667
+ },
+ "MuteMLP(layer=10, fraction=1.0)": {
+  "toward_mistakes": 0.338010285670558,
+  "hearing": 0.5211154729541807
+ },
+ "Head(layer=10, kind='attn', index=0)": {
+  "toward_mistakes": 0.0033103165527181844,
+  "hearing": -0.0028198291030188116
+ },
+ "Head(layer=10, kind='attn', index=1)": {
+  "toward_mistakes": 0.025254365677634727,
+  "hearing": -0.05452715502017025
+ },
+ "Head(layer=10, kind='attn', index=2)": {
+  "toward_mistakes": -0.003241750515170061,
+  "hearing": -0.0006810141106443623
+ },
+ "Head(layer=10, kind='attn', index=3)": {
+  "toward_mistakes": 0.022256597876548323,
+  "hearing": -0.006820837656657197
+ },
+ "Head(layer=10, kind='attn', index=4)": {
+  "toward_mistakes": 0.0001552452643709401,
+  "hearing": 0.00010809633467001589
+ },
+ "Head(layer=10, kind='attn', index=5)": {
+  "toward_mistakes": -0.006302095121807572,
+  "hearing": 0.006551754143502286
+ },
+ "Head(layer=10, kind='attn', index=6)": {
+  "toward_mistakes": -0.004672972278462861,
+  "hearing": 0.1022849567234525
+ },
+ "Head(layer=10, kind='attn', index=7)": {
+  "toward_mistakes": 0.004558975290920753,
+  "hearing": 0.01363724118305587
+ },
+ "Head(layer=10, kind='attn', index=8)": {
+  "toward_mistakes": 0.001666299377878655,
+  "hearing": -0.0002234211812419673
+ },
+ "Head(layer=10, kind='attn', index=9)": {
+  "toward_mistakes": 0.002465846223963286,
+  "hearing": -0.0011638597481775648
+ },
+ "Head(layer=10, kind='attn', index=10)": {
+  "toward_mistakes": 0.000842686949504845,
+  "hearing": -9.678324891471135e-05
+ },
+ "Head(layer=10, kind='attn', index=11)": {
+  "toward_mistakes": -0.10970877856016203,
+  "hearing": -0.056431954933537476
+ },
+ "Head(layer=10, kind='cross_attn', index=0)": {
+  "toward_mistakes": -0.0752527065989046,
+  "hearing": 0.042749367033442454
+ },
+ "Head(layer=10, kind='cross_attn', index=1)": {
+  "toward_mistakes": -0.010792205731074311,
+  "hearing": 0.035206855999098785
+ },
+ "Head(layer=10, kind='cross_attn', index=2)": {
+  "toward_mistakes": -0.0995842354993024,
+  "hearing": -0.08654941163129326
+ },
+ "Head(layer=10, kind='cross_attn', index=3)": {
+  "toward_mistakes": 0.007374206971791253,
+  "hearing": -0.009830521419644356
+ },
+ "Head(layer=10, kind='cross_attn', index=4)": {
+  "toward_mistakes": 0.003743432048294082,
+  "hearing": 0.04085999106367488
+ },
+ "Head(layer=10, kind='cross_attn', index=5)": {
+  "toward_mistakes": -0.10790030616852997,
+  "hearing": -0.05719221590293788
+ },
+ "Head(layer=10, kind='cross_attn', index=6)": {
+  "toward_mistakes": -0.17797315617402454,
+  "hearing": -0.0573274592558537
+ },
+ "Head(layer=10, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.0009345201154551397,
+  "hearing": 0.003389367212851546
+ },
+ "Head(layer=10, kind='cross_attn', index=8)": {
+  "toward_mistakes": 0.012959543615579605,
+  "hearing": -0.03771870127982524
+ },
+ "Head(layer=10, kind='cross_attn', index=9)": {
+  "toward_mistakes": -0.07328972758518404,
+  "hearing": -0.04984474057952504
+ },
+ "Head(layer=10, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.16805901813010404,
+  "hearing": 0.17595437645084377
+ },
+ "Head(layer=10, kind='cross_attn', index=11)": {
+  "toward_mistakes": -0.021242117923167214,
+  "hearing": -0.2648812012953883
+ },
+ "all heads, layer 11, self-attention": {
+  "toward_mistakes": -0.08863733729554557,
+  "hearing": 0.16000561726589968
+ },
+ "all heads, layer 11, cross-attention": {
+  "toward_mistakes": -0.08528323740594956,
+  "hearing": -0.051185661099022894
+ },
+ "MuteMLP(layer=11, fraction=1.0)": {
+  "toward_mistakes": -0.12985681597557353,
+  "hearing": 1.6011904989265728
+ },
+ "Head(layer=11, kind='attn', index=0)": {
+  "toward_mistakes": 0.0033883696628933535,
+  "hearing": 0.0029897884362277694
+ },
+ "Head(layer=11, kind='attn', index=1)": {
+  "toward_mistakes": -0.001266275222103097,
+  "hearing": -0.003409825472368233
+ },
+ "Head(layer=11, kind='attn', index=2)": {
+  "toward_mistakes": 0.006269575614067602,
+  "hearing": 0.08201211670206643
+ },
+ "Head(layer=11, kind='attn', index=3)": {
+  "toward_mistakes": 0.005275368483530052,
+  "hearing": -0.0029170316540527708
+ },
+ "Head(layer=11, kind='attn', index=4)": {
+  "toward_mistakes": -0.022104669362307483,
+  "hearing": 0.02268868974513527
+ },
+ "Head(layer=11, kind='attn', index=5)": {
+  "toward_mistakes": -0.08283211001091528,
+  "hearing": 0.07758319336507125
+ },
+ "Head(layer=11, kind='attn', index=6)": {
+  "toward_mistakes": 0.0002951810343394534,
+  "hearing": -0.0026657674461594283
+ },
+ "Head(layer=11, kind='attn', index=7)": {
+  "toward_mistakes": -0.0040133694807686915,
+  "hearing": -0.0036537448565168162
+ },
+ "Head(layer=11, kind='attn', index=8)": {
+  "toward_mistakes": -0.00045885932114408945,
+  "hearing": -0.00031689430276493624
+ },
+ "Head(layer=11, kind='attn', index=9)": {
+  "toward_mistakes": 0.001744094822142106,
+  "hearing": -0.0017266654305982954
+ },
+ "Head(layer=11, kind='attn', index=10)": {
+  "toward_mistakes": 0.0015639555123110327,
+  "hearing": 0.001861649254958131
+ },
+ "Head(layer=11, kind='attn', index=11)": {
+  "toward_mistakes": 0.0015471376892586264,
+  "hearing": 0.0012095800290508052
+ },
+ "Head(layer=11, kind='cross_attn', index=0)": {
+  "toward_mistakes": 0.3056346726500325,
+  "hearing": -0.21429256743027114
+ },
+ "Head(layer=11, kind='cross_attn', index=1)": {
+  "toward_mistakes": -0.05426403611070629,
+  "hearing": 0.12316715158522218
+ },
+ "Head(layer=11, kind='cross_attn', index=2)": {
+  "toward_mistakes": -0.07691011639932777,
+  "hearing": -0.019814454639951684
+ },
+ "Head(layer=11, kind='cross_attn', index=3)": {
+  "toward_mistakes": -0.029752264006270845,
+  "hearing": 0.08255086052748961
+ },
+ "Head(layer=11, kind='cross_attn', index=4)": {
+  "toward_mistakes": -0.09062949071327919,
+  "hearing": -0.010982520878314084
+ },
+ "Head(layer=11, kind='cross_attn', index=5)": {
+  "toward_mistakes": 0.010509159622920983,
+  "hearing": 0.025484424291385643
+ },
+ "Head(layer=11, kind='cross_attn', index=6)": {
+  "toward_mistakes": 0.0075398501422667685,
+  "hearing": 0.024830786718262665
+ },
+ "Head(layer=11, kind='cross_attn', index=7)": {
+  "toward_mistakes": 0.026110383371511503,
+  "hearing": 0.05972046073940085
+ },
+ "Head(layer=11, kind='cross_attn', index=8)": {
+  "toward_mistakes": -0.0177491499731941,
+  "hearing": 0.012063128045864069
+ },
+ "Head(layer=11, kind='cross_attn', index=9)": {
+  "toward_mistakes": -0.07783046178519726,
+  "hearing": 0.02382475655111982
+ },
+ "Head(layer=11, kind='cross_attn', index=10)": {
+  "toward_mistakes": -0.016189674329427195,
+  "hearing": -0.01926141625477218
+ },
+ "Head(layer=11, kind='cross_attn', index=11)": {
+  "toward_mistakes": 0.00416980911460163,
+  "hearing": 0.036923251839147575
+ }
+}

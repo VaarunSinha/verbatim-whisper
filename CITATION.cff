@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "verbatim-whisper: training-free surgery that stops Whisper from silently correcting grammar"
+type: software
+authors:
+  - family-names: Sinha
+    given-names: Vaarun
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+references:
+  - type: article
+    title: Developing an automated writing placement system for ESL learners
+    authors:
+      - {family-names: Yannakoudakis, given-names: Helen}
+      - {family-names: Andersen, given-names: Øistein E.}
+      - {family-names: Geranpayeh, given-names: Ardeshir}
+      - {family-names: Briscoe, given-names: Ted}
+      - {family-names: Nicholls, given-names: Diane}
+    journal: Applied Measurement in Education
+    volume: 31
+    issue: 3
+    start: 251
+    end: 267
+    year: 2018

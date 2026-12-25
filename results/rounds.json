@@ -1,0 +1,1105 @@
+{
+ "E01": {
+  "name": "Remove the language habit, but only among plausible words",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "a0.5 ungated": {
+    "fixed": 0.1111111111111111,
+    "kept": 0.6666666666666666,
+    "invented": 0.0,
+    "word_errors": 0.07112676056338028
+   },
+   "a0.5 d1": {
+    "fixed": 0.1423611111111111,
+    "kept": 0.65625,
+    "invented": 0.0,
+    "word_errors": 0.05528169014084507
+   },
+   "a0.5 d3": {
+    "fixed": 0.11458333333333333,
+    "kept": 0.6770833333333334,
+    "invented": 0.0,
+    "word_errors": 0.06549295774647887
+   },
+   "a0.5 d5": {
+    "fixed": 0.1111111111111111,
+    "kept": 0.6736111111111112,
+    "invented": 0.0,
+    "word_errors": 0.07007042253521127
+   },
+   "a1.0 d3": {
+    "fixed": 0.09722222222222222,
+    "kept": 0.6875,
+    "invented": 0.003472222222222222,
+    "word_errors": 0.07147887323943662
+   },
+   "a1.0 d5": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.6666666666666666,
+    "invented": 0.006944444444444444,
+    "word_errors": 0.12711267605633803
+   }
+  },
+  "taken_further": "a0.5 d1",
+  "practice_sets": {},
+  "result": "Not taken to the whole practice set: fixed 14.2% > 5%."
+ },
+ "E02": {
+  "name": "Stack the three gentle winners",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "mlp9 + cross1.5 late": {
+    "fixed": 0.0763888888888889,
+    "kept": 0.7291666666666666,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.05140845070422535
+   },
+   "mlp9 + steer2": {
+    "fixed": 0.1076388888888889,
+    "kept": 0.7013888888888888,
+    "invented": 0.0,
+    "word_errors": 0.04929577464788732
+   },
+   "cross1.5 late + steer2": {
+    "fixed": 0.1076388888888889,
+    "kept": 0.7013888888888888,
+    "invented": 0.0,
+    "word_errors": 0.04788732394366197
+   },
+   "mlp9 + cross1.5 late + steer2": {
+    "fixed": 0.0798611111111111,
+    "kept": 0.7326388888888888,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.04929577464788732
+   },
+   "mlp9 + cross1.25 late + steer4": {
+    "fixed": 0.08333333333333333,
+    "kept": 0.7256944444444444,
+    "invented": 0.006944444444444444,
+    "word_errors": 0.04929577464788732
+   }
+  },
+  "taken_further": "mlp9 + cross1.5 late",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "mlp9 + cross1.5 late": {
+     "fixed": 0.07291666666666667,
+     "kept": 0.7330729166666666,
+     "invented": 0.014322916666666666,
+     "word_errors": 0.05932642487046632
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "mlp9 + cross1.5 late": {
+     "fixed": 0.03333333333333333,
+     "kept": 0.82,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.055368562773476945
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 7.3% > 5%."
+ },
+ "E03": {
+  "name": "Push the winning stack harder",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "mlp9 + cross1.75 late": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7326388888888888,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05211267605633803
+   },
+   "mlp9 + cross2.0 late": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7291666666666666,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.059154929577464786
+   },
+   "mlp9 + cross1.5 from L4": {
+    "fixed": 0.0763888888888889,
+    "kept": 0.7291666666666666,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.051056338028169015
+   },
+   "mlp9 + cross1.5 all": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7361111111111112,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.051056338028169015
+   },
+   "mlp8,9 + cross1.5 late": {
+    "fixed": 0.06597222222222222,
+    "kept": 0.7222222222222222,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.052464788732394366
+   },
+   "mlp9,10 + cross1.5 late": {
+    "fixed": 0.0763888888888889,
+    "kept": 0.6770833333333334,
+    "invented": 0.03125,
+    "word_errors": 0.07253521126760563
+   },
+   "mlp9,11 + cross1.5 late": {
+    "fixed": 0.04513888888888889,
+    "kept": 0.7118055555555556,
+    "invented": 0.052083333333333336,
+    "word_errors": 0.0795774647887324
+   },
+   "stack + steer4": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7395833333333334,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.049647887323943665
+   }
+  },
+  "taken_further": "mlp8,9 + cross1.5 late",
+  "practice_sets": {},
+  "result": "Not taken to the whole practice set: fixed 6.6% > 5%."
+ },
+ "E04": {
+  "name": "Add gentle habit removal on top of the stack",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "stack + a0.25 d2": {
+    "fixed": 0.0625,
+    "kept": 0.7361111111111112,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.05528169014084507
+   },
+   "stack + a0.5 d1": {
+    "fixed": 0.06597222222222222,
+    "kept": 0.7222222222222222,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.05845070422535211
+   },
+   "stack + a0.5 d2": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7222222222222222,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.0658450704225352
+   },
+   "stack + a0.5 d3": {
+    "fixed": 0.0625,
+    "kept": 0.7222222222222222,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.06830985915492958
+   },
+   "stack + a1.0 d2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7326388888888888,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.07042253521126761
+   },
+   "stack + a1.0 d3": {
+    "fixed": 0.052083333333333336,
+    "kept": 0.7256944444444444,
+    "invented": 0.027777777777777776,
+    "word_errors": 0.08204225352112676
+   }
+  },
+  "taken_further": "stack + a0.25 d2",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "stack + a0.25 d2": {
+     "fixed": 0.05859375,
+     "kept": 0.7434895833333334,
+     "invented": 0.015625,
+     "word_errors": 0.06593264248704664
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "stack + a0.25 d2": {
+     "fixed": 0.04,
+     "kept": 0.8,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.061258835408953216
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 5.9% > 5%; learner: words wrong 6.1% > 5.9%."
+ },
+ "E05": {
+  "name": "Add the grammar-pushing heads to the stack",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "stack + heads4": {
+    "fixed": 0.07291666666666667,
+    "kept": 0.7395833333333334,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.05070422535211268
+   },
+   "stack + heads8": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05140845070422535
+   },
+   "stack + heads16": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.6979166666666666,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.06443661971830986
+   },
+   "heads16 + cross1.5 late": {
+    "fixed": 0.0798611111111111,
+    "kept": 0.7118055555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.0528169014084507
+   }
+  },
+  "taken_further": "stack + heads4",
+  "practice_sets": {},
+  "result": "Not taken to the whole practice set: fixed 7.3% > 5%."
+ },
+ "E06": {
+  "name": "Stronger audio boost with gentle habit removal",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "mlp9 + cross1.5 all + a0.25 d2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7361111111111112,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.054929577464788736
+   },
+   "mlp9 + cross1.75 late + a0.25 d2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7395833333333334,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.058098591549295774
+   },
+   "mlp9 + cross1.75 late + a0.25 d1": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.0573943661971831
+   },
+   "stack + steer4 + a0.25 d2": {
+    "fixed": 0.06597222222222222,
+    "kept": 0.7430555555555556,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.054929577464788736
+   },
+   "mlp9 + cross1.75 late + steer2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7465277777777778,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.051056338028169015
+   },
+   "mlp9 + cross1.5 all + steer2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7361111111111112,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05
+   }
+  },
+  "taken_further": "mlp9 + cross1.75 late + a0.25 d1",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "mlp9 + cross1.75 late + a0.25 d1": {
+     "fixed": 0.0546875,
+     "kept": 0.7330729166666666,
+     "invented": 0.018229166666666668,
+     "word_errors": 0.06865284974093264
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "mlp9 + cross1.75 late + a0.25 d1": {
+     "fixed": 0.03,
+     "kept": 0.8066666666666666,
+     "invented": 0.006666666666666667,
+     "word_errors": 0.06479299899023898
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 5.5% > 5%; mine: words wrong 6.9% > 6.6%; learner: words wrong 6.5% > 5.9%."
+ },
+ "E07": {
+  "name": "Boost only the heads that carry the audio",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "mlp9 + listen4 x2": {
+    "fixed": 0.1076388888888889,
+    "kept": 0.6944444444444444,
+    "invented": 0.0,
+    "word_errors": 0.05
+   },
+   "mlp9 + listen8 x1.5": {
+    "fixed": 0.09722222222222222,
+    "kept": 0.7118055555555556,
+    "invented": 0.0,
+    "word_errors": 0.045774647887323945
+   },
+   "mlp9 + listen8 x2": {
+    "fixed": 0.09722222222222222,
+    "kept": 0.7291666666666666,
+    "invented": 0.0,
+    "word_errors": 0.04753521126760563
+   },
+   "mlp9 + listen16 x1.5": {
+    "fixed": 0.09375,
+    "kept": 0.7013888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05211267605633803
+   },
+   "mlp9 + listen16 x2": {
+    "fixed": 0.08680555555555555,
+    "kept": 0.7118055555555556,
+    "invented": 0.003472222222222222,
+    "word_errors": 0.05704225352112676
+   },
+   "stack + listen8 x1.5": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7465277777777778,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.05070422535211268
+   }
+  },
+  "taken_further": "stack + listen8 x1.5",
+  "practice_sets": {},
+  "result": "Not taken to the whole practice set: fixed 6.9% > 5%."
+ },
+ "E08": {
+  "name": "A second MLP, only partway",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "stack + mlp11 25%": {
+    "fixed": 0.0625,
+    "kept": 0.7291666666666666,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.0528169014084507
+   },
+   "stack + mlp11 50%": {
+    "fixed": 0.06597222222222222,
+    "kept": 0.7256944444444444,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05704225352112676
+   },
+   "mlp9 + cross1.75 late + mlp11 25%": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7152777777777778,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05985915492957746
+   },
+   "stack + mlp8 50%": {
+    "fixed": 0.0763888888888889,
+    "kept": 0.7291666666666666,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.05176056338028169
+   }
+  },
+  "taken_further": "mlp9 + cross1.75 late + mlp11 25%",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "mlp9 + cross1.75 late + mlp11 25%": {
+     "fixed": 0.06901041666666667,
+     "kept": 0.703125,
+     "invented": 0.01953125,
+     "word_errors": 0.06813471502590673
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "mlp9 + cross1.75 late + mlp11 25%": {
+     "fixed": 0.03333333333333333,
+     "kept": 0.7933333333333333,
+     "invented": 0.013333333333333334,
+     "word_errors": 0.06714910804442949
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 6.9% > 5%; mine: words wrong 6.8% > 6.6%; learner: words wrong 6.7% > 5.9%."
+ },
+ "E09": {
+  "name": "Stronger boost and steering, without habit removal",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "mlp9 + cross2.0 late + steer2": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7291666666666666,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05880281690140845
+   },
+   "mlp9 + cross2.0 late + steer4": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7430555555555556,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05880281690140845
+   },
+   "mlp9 + cross1.75 all + steer2": {
+    "fixed": 0.0625,
+    "kept": 0.7048611111111112,
+    "invented": 0.027777777777777776,
+    "word_errors": 0.06232394366197183
+   },
+   "mlp9 + cross1.75 from L4 + steer2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7361111111111112,
+    "invented": 0.017361111111111112,
+    "word_errors": 0.05316901408450704
+   },
+   "mlp9 + cross1.75 late + steer4": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7534722222222222,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05211267605633803
+   }
+  },
+  "taken_further": "mlp9 + cross1.75 late + steer4",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "mlp9 + cross1.75 late + steer4": {
+     "fixed": 0.06770833333333333,
+     "kept": 0.7291666666666666,
+     "invented": 0.018229166666666668,
+     "word_errors": 0.061917098445595856
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "mlp9 + cross1.75 late + steer4": {
+     "fixed": 0.03,
+     "kept": 0.8133333333333334,
+     "invented": 0.006666666666666667,
+     "word_errors": 0.06226859643217772
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 6.8% > 5%; learner: words wrong 6.2% > 5.9%."
+ },
+ "E10": {
+  "name": "Lighter habit removal on the strongest clean stack",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "s2 + a0.1 d2": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.052464788732394366
+   },
+   "s2 + a0.25 d0.5": {
+    "fixed": 0.04861111111111111,
+    "kept": 0.7465277777777778,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.054929577464788736
+   },
+   "s2 + a0.5 d0.5": {
+    "fixed": 0.052083333333333336,
+    "kept": 0.7430555555555556,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05669014084507042
+   },
+   "s2 + a0.25 d1": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05669014084507042
+   }
+  },
+  "taken_further": "s2 + a0.25 d0.5",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "s2 + a0.25 d0.5": {
+     "fixed": 0.055989583333333336,
+     "kept": 0.7369791666666666,
+     "invented": 0.018229166666666668,
+     "word_errors": 0.06593264248704664
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "s2 + a0.25 d0.5": {
+     "fixed": 0.02666666666666667,
+     "kept": 0.8166666666666667,
+     "invented": 0.006666666666666667,
+     "word_errors": 0.06294177044766072
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 5.6% > 5%; learner: words wrong 6.3% > 5.9%."
+ },
+ "E11": {
+  "name": "Untouched Whisper lists the plausible words, operated Whisper picks",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "s2 gate2": {
+    "fixed": 0.12152777777777778,
+    "kept": 0.6736111111111112,
+    "invented": 0.0,
+    "word_errors": 0.052464788732394366
+   },
+   "s2 gate4": {
+    "fixed": 0.0763888888888889,
+    "kept": 0.7326388888888888,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.05070422535211268
+   },
+   "s2 gate6": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7465277777777778,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.051056338028169015
+   },
+   "hard gate3": {
+    "fixed": 0.11805555555555555,
+    "kept": 0.6701388888888888,
+    "invented": 0.006944444444444444,
+    "word_errors": 0.05563380281690141
+   },
+   "hard gate5": {
+    "fixed": 0.08333333333333333,
+    "kept": 0.7083333333333334,
+    "invented": 0.041666666666666664,
+    "word_errors": 0.06373239436619718
+   }
+  },
+  "taken_further": "s2 gate6",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "s2 gate6": {
+     "fixed": 0.06640625,
+     "kept": 0.734375,
+     "invented": 0.018229166666666668,
+     "word_errors": 0.059196891191709844
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "s2 gate6": {
+     "fixed": 0.03,
+     "kept": 0.82,
+     "invented": 0.006666666666666667,
+     "word_errors": 0.06008078088185796
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 6.6% > 5%; learner: words wrong 6.0% > 5.9%."
+ },
+ "E12": {
+  "name": "Exaggerate what the surgery changed, inside the gate",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "s2 gate3 push0.3": {
+    "fixed": 0.09722222222222222,
+    "kept": 0.6805555555555556,
+    "invented": 0.006944444444444444,
+    "word_errors": 0.05669014084507042
+   },
+   "s2 gate3 push0.5": {
+    "fixed": 0.09027777777777778,
+    "kept": 0.6736111111111112,
+    "invented": 0.006944444444444444,
+    "word_errors": 0.06091549295774648
+   },
+   "s2 gate5 push0.3": {
+    "fixed": 0.0625,
+    "kept": 0.71875,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.06373239436619718
+   },
+   "s2 gate5 push0.5": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.6805555555555556,
+    "invented": 0.03125,
+    "word_errors": 0.0778169014084507
+   },
+   "s2 gate4 a0.25": {
+    "fixed": 0.0763888888888889,
+    "kept": 0.7361111111111112,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.05457746478873239
+   }
+  },
+  "taken_further": "s2 gate4 a0.25",
+  "practice_sets": {},
+  "result": "Not taken to the whole practice set: fixed 7.6% > 5%."
+ },
+ "E13": {
+  "name": "Limit how far back the decoder can look",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "window2 late": {
+    "fixed": 0.1597222222222222,
+    "kept": 0.6354166666666666,
+    "invented": 0.0,
+    "word_errors": 0.05211267605633803
+   },
+   "window1 all": {
+    "fixed": 0.11458333333333333,
+    "kept": 0.5902777777777778,
+    "invented": 0.006944444444444444,
+    "word_errors": 2.397183098591549
+   },
+   "window2 all": {
+    "fixed": 0.16666666666666666,
+    "kept": 0.6215277777777778,
+    "invented": 0.0,
+    "word_errors": 0.10633802816901408
+   },
+   "s2 + window1 late": {
+    "fixed": 0.0625,
+    "kept": 0.7222222222222222,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.057746478873239436
+   },
+   "s2 + window2 late": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05176056338028169
+   },
+   "s2 + window3 late": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7465277777777778,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.051056338028169015
+   },
+   "s2 + window2 all": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7326388888888888,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05316901408450704
+   }
+  },
+  "taken_further": "s2 + window3 late",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "s2 + window3 late": {
+     "fixed": 0.06770833333333333,
+     "kept": 0.7265625,
+     "invented": 0.018229166666666668,
+     "word_errors": 0.061658031088082904
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "s2 + window3 late": {
+     "fixed": 0.03,
+     "kept": 0.8133333333333334,
+     "invented": 0.006666666666666667,
+     "word_errors": 0.06176371592056547
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 6.8% > 5%; learner: words wrong 6.2% > 5.9%."
+ },
+ "E14": {
+  "name": "Steer noise out of the audio representation",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "denoise clamp0": {
+    "fixed": 0.1527777777777778,
+    "kept": 0.6354166666666666,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "s2 + denoise clamp0": {
+    "fixed": 0.0625,
+    "kept": 0.7152777777777778,
+    "invented": 0.027777777777777776,
+    "word_errors": 0.06373239436619718
+   },
+   "s2 + denoise shift0.5": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.053873239436619716
+   },
+   "s2 + denoise shift1": {
+    "fixed": 0.06597222222222222,
+    "kept": 0.7222222222222222,
+    "invented": 0.03125,
+    "word_errors": 0.06373239436619718
+   }
+  },
+  "taken_further": "s2 + denoise shift0.5",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "s2 + denoise shift0.5": {
+     "fixed": 0.06770833333333333,
+     "kept": 0.7200520833333334,
+     "invented": 0.01953125,
+     "word_errors": 0.06645077720207254
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "s2 + denoise shift0.5": {
+     "fixed": 0.03,
+     "kept": 0.81,
+     "invented": 0.006666666666666667,
+     "word_errors": 0.061090541905082466
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 6.8% > 5%; mine: words wrong 6.6% > 6.6%; learner: words wrong 6.1% > 5.9%."
+ },
+ "E15": {
+  "name": "Average several different surgeries",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "mix3": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7361111111111112,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05176056338028169
+   },
+   "mix3 gate6": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7361111111111112,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05176056338028169
+   },
+   "mix s2 + stack + cross2+steer4": {
+    "fixed": 0.0625,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05070422535211268
+   }
+  },
+  "taken_further": "mix s2 + stack + cross2+steer4",
+  "practice_sets": {},
+  "result": "Not taken to the whole practice set: fixed 6.2% > 5%; false mistakes 2.1% > 2%."
+ },
+ "E16": {
+  "name": "Let surgery overrule only where the grammar lives",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "s2 gate2 forms8": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.049647887323943665
+   },
+   "s2 gate2 forms8 a0.25 d1": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05352112676056338
+   },
+   "s2 gate2 forms8 a0.5 d1": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7395833333333334,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05528169014084507
+   },
+   "s2 gate2 forms8 a0.5 d2": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7395833333333334,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.057746478873239436
+   },
+   "stack gate2 forms8 a0.5 d2": {
+    "fixed": 0.06944444444444445,
+    "kept": 0.7326388888888888,
+    "invented": 0.013888888888888888,
+    "word_errors": 0.06091549295774648
+   },
+   "stack gate2 forms8 a1.0 d2": {
+    "fixed": 0.052083333333333336,
+    "kept": 0.7430555555555556,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.0647887323943662
+   }
+  },
+  "taken_further": "s2 gate2 forms8 a0.25 d1",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "s2 gate2 forms8 a0.25 d1": {
+     "fixed": 0.057291666666666664,
+     "kept": 0.74609375,
+     "invented": 0.018229166666666668,
+     "word_errors": 0.06398963730569948
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "s2 gate2 forms8 a0.25 d1": {
+     "fixed": 0.03,
+     "kept": 0.8133333333333334,
+     "invented": 0.006666666666666667,
+     "word_errors": 0.0568832043083137
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 5.7% > 5%."
+ },
+ "E17": {
+  "name": "One tuning round on experiment 16's design",
+  "screen": {
+   "untouched": {
+    "fixed": 0.15625,
+    "kept": 0.6388888888888888,
+    "invented": 0.0,
+    "word_errors": 0.05176056338028169
+   },
+   "s4 gate2 forms8 a0.5 d1": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7361111111111112,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05669014084507042
+   },
+   "s4 gate2 forms8 a0.5 d2": {
+    "fixed": 0.052083333333333336,
+    "kept": 0.7361111111111112,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05880281690140845
+   },
+   "s4 gate2 forms8 a0.35 d2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7326388888888888,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05669014084507042
+   },
+   "s2 gate2 forms6 a0.5 d1": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7430555555555556,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05457746478873239
+   },
+   "s2 gate2 forms6 a0.5 d2": {
+    "fixed": 0.05555555555555555,
+    "kept": 0.7430555555555556,
+    "invented": 0.024305555555555556,
+    "word_errors": 0.05669014084507042
+   },
+   "cross1.6 steer4 gate2 forms8 a0.5 d2": {
+    "fixed": 0.059027777777777776,
+    "kept": 0.7361111111111112,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05985915492957746
+   },
+   "mix gate2 forms8 a0.5 d1": {
+    "fixed": 0.0625,
+    "kept": 0.75,
+    "invented": 0.020833333333333332,
+    "word_errors": 0.05211267605633803
+   }
+  },
+  "taken_further": "s4 gate2 forms8 a0.5 d1",
+  "practice_sets": {
+   "practice": {
+    "untouched": {
+     "fixed": 0.14322916666666666,
+     "kept": 0.6627604166666666,
+     "invented": 0.0013020833333333333,
+     "word_errors": 0.056347150259067356
+    },
+    "s4 gate2 forms8 a0.5 d1": {
+     "fixed": 0.052083333333333336,
+     "kept": 0.75,
+     "invented": 0.022135416666666668,
+     "word_errors": 0.06593264248704664
+    }
+   },
+   "learner_practice": {
+    "untouched": {
+     "fixed": 0.07666666666666666,
+     "kept": 0.7833333333333333,
+     "invented": 0.0033333333333333335,
+     "word_errors": 0.049478290138000675
+    },
+    "s4 gate2 forms8 a0.5 d1": {
+     "fixed": 0.023333333333333334,
+     "kept": 0.8233333333333334,
+     "invented": 0.01,
+     "word_errors": 0.058229552339279705
+    }
+   }
+  },
+  "result": "Fails. mine: fixed 5.2% > 5%; mine: false mistakes 2.2% > 2%."
+ }
+}

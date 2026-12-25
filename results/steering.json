@@ -1,0 +1,192 @@
+{
+ "untouched": {
+  "calibration": {
+   "fixed": 0.15625,
+   "kept": 0.6388888888888888,
+   "invented": 0.0,
+   "word_errors": 0.05176056338028169
+  },
+  "test": {
+   "fixed": 0.13541666666666666,
+   "kept": 0.6770833333333334,
+   "invented": 0.0020833333333333333,
+   "word_errors": 0.05901639344262295
+  }
+ },
+ "strength 0.5": {
+  "calibration": {
+   "fixed": 0.1527777777777778,
+   "kept": 0.6458333333333334,
+   "invented": 0.0,
+   "word_errors": 0.05176056338028169
+  }
+ },
+ "strength 1.0": {
+  "calibration": {
+   "fixed": 0.14930555555555555,
+   "kept": 0.6597222222222222,
+   "invented": 0.0,
+   "word_errors": 0.05035211267605634
+  }
+ },
+ "strength 2.0": {
+  "calibration": {
+   "fixed": 0.14583333333333334,
+   "kept": 0.6770833333333334,
+   "invented": 0.0,
+   "word_errors": 0.04823943661971831
+  }
+ },
+ "strength 4.0": {
+  "calibration": {
+   "fixed": 0.1284722222222222,
+   "kept": 0.7013888888888888,
+   "invented": 0.0,
+   "word_errors": 0.04753521126760563
+  },
+  "test": {
+   "fixed": 0.09791666666666667,
+   "kept": 0.7208333333333333,
+   "invented": 0.010416666666666666,
+   "word_errors": 0.05594262295081967
+  }
+ },
+ "remove the direction, layer 7": {
+  "calibration": {
+   "fixed": 0.19791666666666666,
+   "kept": 0.5902777777777778,
+   "invented": 0.0,
+   "word_errors": 0.05669014084507042
+  }
+ },
+ "best by hearing: layer 5, remove the direction": {
+  "calibration": {
+   "fixed": 0.21875,
+   "kept": 0.5659722222222222,
+   "invented": 0.0,
+   "word_errors": 0.06126760563380282
+  }
+ },
+ "from 2 pairs": {
+  "calibration": {
+   "fixed": 0.14930555555555555,
+   "kept": 0.6631944444444444,
+   "invented": 0.0,
+   "word_errors": 0.05035211267605634
+  }
+ },
+ "from 4 pairs": {
+  "calibration": {
+   "fixed": 0.1423611111111111,
+   "kept": 0.6736111111111112,
+   "invented": 0.0,
+   "word_errors": 0.04823943661971831
+  }
+ },
+ "from 8 pairs": {
+  "calibration": {
+   "fixed": 0.1284722222222222,
+   "kept": 0.6979166666666666,
+   "invented": 0.0,
+   "word_errors": 0.04647887323943662
+  },
+  "test": {
+   "fixed": 0.10833333333333334,
+   "kept": 0.7104166666666667,
+   "invented": 0.008333333333333333,
+   "word_errors": 0.056762295081967215
+  }
+ },
+ "from 16 pairs": {
+  "calibration": {
+   "fixed": 0.14930555555555555,
+   "kept": 0.6736111111111112,
+   "invented": 0.0,
+   "word_errors": 0.048591549295774646
+  }
+ },
+ "random direction, seed 0": {
+  "calibration": {
+   "fixed": 0.14930555555555555,
+   "kept": 0.6527777777777778,
+   "invented": 0.0,
+   "word_errors": 0.05035211267605634
+  },
+  "test": {
+   "fixed": 0.12916666666666668,
+   "kept": 0.6895833333333333,
+   "invented": 0.004166666666666667,
+   "word_errors": 0.057991803278688525
+  }
+ },
+ "shuffled labels, seed 0": {
+  "calibration": {
+   "fixed": 0.1597222222222222,
+   "kept": 0.6354166666666666,
+   "invented": 0.0,
+   "word_errors": 0.05211267605633803
+  },
+  "test": {
+   "fixed": 0.1375,
+   "kept": 0.675,
+   "invented": 0.0020833333333333333,
+   "word_errors": 0.05983606557377049
+  }
+ },
+ "random direction, seed 1": {
+  "calibration": {
+   "fixed": 0.15625,
+   "kept": 0.6354166666666666,
+   "invented": 0.0,
+   "word_errors": 0.0528169014084507
+  },
+  "test": {
+   "fixed": 0.13333333333333333,
+   "kept": 0.6875,
+   "invented": 0.004166666666666667,
+   "word_errors": 0.05881147540983606
+  }
+ },
+ "shuffled labels, seed 1": {
+  "calibration": {
+   "fixed": 0.1597222222222222,
+   "kept": 0.6319444444444444,
+   "invented": 0.0,
+   "word_errors": 0.053873239436619716
+  },
+  "test": {
+   "fixed": 0.1375,
+   "kept": 0.6708333333333333,
+   "invented": 0.0020833333333333333,
+   "word_errors": 0.060655737704918035
+  }
+ },
+ "random direction, seed 2": {
+  "calibration": {
+   "fixed": 0.15625,
+   "kept": 0.6423611111111112,
+   "invented": 0.0,
+   "word_errors": 0.05211267605633803
+  },
+  "test": {
+   "fixed": 0.12916666666666668,
+   "kept": 0.68125,
+   "invented": 0.004166666666666667,
+   "word_errors": 0.06004098360655738
+  }
+ },
+ "shuffled labels, seed 2": {
+  "calibration": {
+   "fixed": 0.16319444444444445,
+   "kept": 0.6215277777777778,
+   "invented": 0.0,
+   "word_errors": 0.054225352112676053
+  },
+  "test": {
+   "fixed": 0.13541666666666666,
+   "kept": 0.6791666666666667,
+   "invented": 0.004166666666666667,
+   "word_errors": 0.05983606557377049
+  }
+ }
+}

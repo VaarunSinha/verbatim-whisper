@@ -1,0 +1,97 @@
+category	grammatical	ungrammatical
+prep_omission	She is waiting for her friend.	She is waiting her friend.
+prep_omission	They agreed to the new plan.	They agreed the new plan.
+prep_omission	I want to talk to the manager.	I want to talk the manager.
+prep_omission	He apologised for the mistake.	He apologised the mistake.
+prep_omission	We go to work by bus.	We go work by bus.
+prep_omission	Do you believe in ghosts?	Do you believe ghosts?
+prep_omission	The child is playing with the ball.	The child is playing the ball.
+prep_omission	I paid for the tickets.	I paid the tickets.
+prep_wrong	My sister is good at cooking.	My sister is good in cooking.
+prep_wrong	We are proud of our team.	We are proud on our team.
+prep_wrong	He was born in March.	He was born on March.
+prep_wrong	The shop is open on Sunday.	The shop is open in Sunday.
+prep_wrong	I am tired of this noise.	I am tired from this noise.
+prep_wrong	She is angry with her brother.	She is angry on her brother.
+prep_wrong	They live at number ten.	They live in number ten.
+prep_wrong	I have been here since morning.	I have been here from morning.
+agreement	The boys are reading quietly.	The boys is reading quietly.
+agreement	My parents were very kind.	My parents was very kind.
+agreement	These apples are sweet.	These apples is sweet.
+agreement	You were late again.	You was late again.
+agreement	The lights are still on.	The lights is still on.
+agreement	There are two chairs here.	There is two chairs here.
+agreement	My friends have a car.	My friends has a car.
+agreement	People like good food.	People likes good food.
+third_person	My father works in a bank.	My father work in a bank.
+third_person	She drinks coffee every morning.	She drink coffee every morning.
+third_person	The train leaves at seven.	The train leave at seven.
+third_person	He knows the answer.	He know the answer.
+third_person	The office closes at nine.	The office close at nine.
+third_person	The baby sleeps all afternoon.	The baby sleep all afternoon.
+third_person	Priya speaks three languages.	Priya speak three languages.
+third_person	This phone costs too much.	This phone cost too much.
+past_tense	I watched a film last night.	I watch a film last night.
+past_tense	She bought a new dress yesterday.	She buy a new dress yesterday.
+past_tense	We walked home after class.	We walk home after class.
+past_tense	He came late this morning.	He come late this morning.
+past_tense	They played cricket on Saturday.	They play cricket on Saturday.
+past_tense	I saw your brother yesterday.	I see your brother yesterday.
+past_tense	The match started an hour ago.	The match start an hour ago.
+past_tense	She called me two days ago.	She call me two days ago.
+article_missing	I need a pen.	I need pen.
+article_missing	My aunt is a nurse.	My aunt is nurse.
+article_missing	Please close the window.	Please close window.
+article_missing	He bought an umbrella.	He bought umbrella.
+article_missing	We saw a snake in the garden.	We saw snake in the garden.
+article_missing	I took the last seat.	I took last seat.
+article_missing	Can I have a glass of water?	Can I have glass of water?
+article_missing	My uncle is an engineer.	My uncle is engineer.
+auxiliary_missing	What are you doing tonight?	What you doing tonight?
+auxiliary_missing	He is sleeping in his room.	He sleeping in his room.
+auxiliary_missing	Where do you work?	Where you work?
+auxiliary_missing	I have been waiting all day.	I been waiting all day.
+auxiliary_missing	They are coming by train.	They coming by train.
+auxiliary_missing	When did the class start?	When the class start?
+auxiliary_missing	The food is getting cold.	The food getting cold.
+auxiliary_missing	Does he like sweets?	He like sweets?
+plural	I have three brothers.	I have three brother.
+plural	She reads many books.	She reads many book.
+plural	We stayed for five days.	We stayed for five day.
+plural	There are a lot of cars outside.	There are a lot of car outside.
+plural	He has two dogs.	He has two dog.
+plural	All the students passed.	All the student passed.
+plural	I ate some biscuits.	I ate some biscuit.
+plural	These shoes are expensive.	These shoe are expensive.
+participle	I have eaten my lunch.	I have ate my lunch.
+participle	She has written the letter.	She has wrote the letter.
+participle	We have seen that film.	We have saw that film.
+participle	He has gone to the market.	He has went to the market.
+participle	The glass was broken.	The glass was broke.
+participle	Someone has taken my bag.	Someone has took my bag.
+participle	I have never spoken to him.	I have never spoke to him.
+participle	The dog has bitten the postman.	The dog has bit the postman.
+overregular	He brought some flowers.	He bringed some flowers.
+overregular	I slept very well.	I sleeped very well.
+overregular	She sold her old bike.	She selled her old bike.
+overregular	The bird flew away.	The bird flied away.
+overregular	We drank mango juice.	We drinked mango juice.
+overregular	They built a small house.	They builded a small house.
+overregular	I found my wallet.	I finded my wallet.
+overregular	He fell off the chair.	He falled off the chair.
+uncountable	Can you give me some advice?	Can you give me some advices?
+uncountable	We had wonderful weather.	We had wonderful weathers.
+uncountable	The news is very good.	The news are very good.
+uncountable	Thank you for your help with the research.	Thank you for your help with the researches.
+uncountable	She gave me useful information.	She gave me useful informations.
+uncountable	There is too much traffic today.	There is too much traffics today.
+uncountable	His luggage is very heavy.	His luggages are very heavy.
+uncountable	I need more equipment.	I need more equipments.
+double_marking	Did you go to school?	Did you went to school?
+double_marking	She didn't call me.	She didn't called me.
+double_marking	He doesn't like milk.	He doesn't likes milk.
+double_marking	I didn't see the sign.	I didn't saw the sign.
+double_marking	Can he swim?	Can he swims?
+double_marking	This road is wider than that one.	This road is more wider than that one.
+double_marking	We will return tomorrow.	We will return back tomorrow.
+double_marking	It is the biggest room.	It is the most biggest room.

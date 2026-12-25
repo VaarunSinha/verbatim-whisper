@@ -1,0 +1,97 @@
+category	grammatical	ungrammatical
+prep_omission	I will cook for my family.	I will cook my family.
+prep_omission	Please look at the picture.	Please look the picture.
+prep_omission	I am looking for my keys.	I am looking my keys.
+prep_omission	Can you listen to this song?	Can you listen this song?
+prep_omission	We waited for the bus.	We waited the bus.
+prep_omission	She goes to school by train.	She goes school by train.
+prep_omission	He will take care of the dog.	He will take care the dog.
+prep_omission	Let me think about it.	Let me think it.
+prep_wrong	She is good at maths.	She is good in maths.
+prep_wrong	He is married to a doctor.	He is married with a doctor.
+prep_wrong	It depends on the weather.	It depends of the weather.
+prep_wrong	We arrived at the airport.	We arrived to the airport.
+prep_wrong	I am interested in music.	I am interested on music.
+prep_wrong	They are afraid of dogs.	They are afraid from dogs.
+prep_wrong	The meeting is on Monday.	The meeting is in Monday.
+prep_wrong	I will call you at night.	I will call you in night.
+agreement	They were sleeping all day.	They was sleeping all day.
+agreement	We were very happy.	We was very happy.
+agreement	The children are playing outside.	The children is playing outside.
+agreement	My parents were at home.	My parents was at home.
+agreement	There are many people here.	There is many people here.
+agreement	You were right about him.	You was right about him.
+agreement	He does not like coffee.	He do not like coffee.
+agreement	These books are expensive.	These books is expensive.
+third_person	She goes to the gym.	She go to the gym.
+third_person	He plays football every evening.	He play football every evening.
+third_person	My brother works in a bank.	My brother work in a bank.
+third_person	It rains a lot here.	It rain a lot here.
+third_person	The shop opens at nine.	The shop open at nine.
+third_person	My mother makes excellent tea.	My mother make excellent tea.
+third_person	Ravi likes old movies.	Ravi like old movies.
+third_person	The baby cries at night.	The baby cry at night.
+past_tense	Yesterday I walked to the office.	Yesterday I walk to the office.
+past_tense	Last night we watched a film.	Last night we watch a film.
+past_tense	I went to Delhi last year.	I go to Delhi last year.
+past_tense	She called me an hour ago.	She call me an hour ago.
+past_tense	We bought a car last week.	We buy a car last week.
+past_tense	He arrived early yesterday.	He arrive early yesterday.
+past_tense	They played chess all evening.	They play chess all evening.
+past_tense	I saw him on Sunday.	I see him on Sunday.
+plural	I have two cats.	I have two cat.
+plural	She bought five apples.	She bought five apple.
+plural	There are three chairs in the room.	There are three chair in the room.
+plural	We stayed for six days.	We stayed for six day.
+plural	He has many friends here.	He has many friend here.
+plural	I read several books.	I read several book.
+plural	Those boys are my cousins.	Those boys are my cousin.
+plural	The ticket costs ten dollars.	The ticket costs ten dollar.
+article_missing	I saw a dog outside.	I saw dog outside.
+article_missing	She is a teacher.	She is teacher.
+article_missing	He bought a new phone.	He bought new phone.
+article_missing	Can you open the window?	Can you open window?
+article_missing	I am going to the market.	I am going to market.
+article_missing	We live in a small house.	We live in small house.
+article_missing	The sun is very hot.	Sun is very hot.
+article_missing	Give me a glass of water.	Give me glass of water.
+auxiliary_missing	He is going home now.	He going home now.
+auxiliary_missing	What are you doing there?	What you doing there?
+auxiliary_missing	Where do you live?	Where you live?
+auxiliary_missing	They have finished the work.	They finished the work.
+auxiliary_missing	I am waiting outside.	I waiting outside.
+auxiliary_missing	Why did she leave early?	Why she leave early?
+auxiliary_missing	She has been there before.	She been there before.
+auxiliary_missing	We will be there soon.	We will there soon.
+participle	I have gone there twice.	I have went there twice.
+participle	She has eaten her lunch.	She has ate her lunch.
+participle	The window was broken by a ball.	The window was broke by a ball.
+participle	He has written a letter.	He has wrote a letter.
+participle	We have seen that movie.	We have saw that movie.
+participle	They have taken the money.	They have took the money.
+participle	I have never driven a truck.	I have never drove a truck.
+participle	The song was sung by a child.	The song was sang by a child.
+double_marking	He did not go to work.	He did not went to work.
+double_marking	Did you see the news?	Did you saw the news?
+double_marking	This one is better than that.	This one is more better than that.
+double_marking	I can swim very well.	I can to swim very well.
+double_marking	She made me laugh.	She made me to laugh.
+double_marking	We did not know the answer.	We did not knew the answer.
+double_marking	He is taller than me.	He is more taller than me.
+double_marking	You must finish this today.	You must to finish this today.
+overregular	The children went to the park.	The childrens went to the park.
+overregular	I bought some bread.	I buyed some bread.
+overregular	He ran to the station.	He runned to the station.
+overregular	She caught the ball.	She catched the ball.
+overregular	The men are waiting.	The mans are waiting.
+overregular	We thought about the plan.	We thinked about the plan.
+overregular	My feet are cold.	My foots are cold.
+overregular	He taught us English.	He teached us English.
+uncountable	I need some information.	I need some informations.
+uncountable	She gave me good advice.	She gave me good advices.
+uncountable	We bought new furniture.	We bought new furnitures.
+uncountable	I have a lot of homework.	I have a lot of homeworks.
+uncountable	There is too much traffic.	There are too many traffics.
+uncountable	He has very little luggage.	He has very little luggages.
+uncountable	The equipment is very old.	The equipments are very old.
+uncountable	I did some research on it.	I did some researches on it.

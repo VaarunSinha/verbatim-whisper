@@ -1,0 +1,136 @@
+{
+ "untouched": {
+  "calibration": {
+   "fixed": 0.15625,
+   "kept": 0.6388888888888888,
+   "invented": 0.0,
+   "word_errors": 0.05176056338028169
+  },
+  "test": {
+   "fixed": 0.13541666666666666,
+   "kept": 0.6770833333333334,
+   "invented": 0.0020833333333333333,
+   "word_errors": 0.05901639344262295
+  }
+ },
+ "text x0.9, all layers": {
+  "calibration": {
+   "fixed": 0.16319444444444445,
+   "kept": 0.6388888888888888,
+   "invented": 0.0,
+   "word_errors": 0.052464788732394366
+  }
+ },
+ "text x0.75, all layers": {
+  "calibration": {
+   "fixed": 0.16319444444444445,
+   "kept": 0.6319444444444444,
+   "invented": 0.0,
+   "word_errors": 0.05352112676056338
+  }
+ },
+ "text x0.5, all layers": {
+  "calibration": {
+   "fixed": 0.15625,
+   "kept": 0.6076388888888888,
+   "invented": 0.003472222222222222,
+   "word_errors": 0.0647887323943662
+  }
+ },
+ "audio x1.25, all layers": {
+  "calibration": {
+   "fixed": 0.1423611111111111,
+   "kept": 0.6701388888888888,
+   "invented": 0.0,
+   "word_errors": 0.05035211267605634
+  }
+ },
+ "audio x1.5, all layers": {
+  "calibration": {
+   "fixed": 0.09375,
+   "kept": 0.7083333333333334,
+   "invented": 0.010416666666666666,
+   "word_errors": 0.04894366197183098
+  },
+  "test": {
+   "fixed": 0.09375,
+   "kept": 0.73125,
+   "invented": 0.0125,
+   "word_errors": 0.05963114754098361
+  }
+ },
+ "audio x2.0, all layers": {
+  "calibration": {
+   "fixed": 0.06944444444444445,
+   "kept": 0.6527777777777778,
+   "invented": 0.03125,
+   "word_errors": 0.15704225352112677
+  }
+ },
+ "text x0.9, layers 6-11": {
+  "calibration": {
+   "fixed": 0.1597222222222222,
+   "kept": 0.6388888888888888,
+   "invented": 0.0,
+   "word_errors": 0.052464788732394366
+  }
+ },
+ "text x0.75, layers 6-11": {
+  "calibration": {
+   "fixed": 0.16319444444444445,
+   "kept": 0.6423611111111112,
+   "invented": 0.0,
+   "word_errors": 0.05352112676056338
+  },
+  "test": {
+   "fixed": 0.12083333333333333,
+   "kept": 0.6875,
+   "invented": 0.0020833333333333333,
+   "word_errors": 0.06086065573770492
+  }
+ },
+ "text x0.5, layers 6-11": {
+  "calibration": {
+   "fixed": 0.16319444444444445,
+   "kept": 0.625,
+   "invented": 0.0,
+   "word_errors": 0.0573943661971831
+  }
+ },
+ "audio x1.25, layers 6-11": {
+  "calibration": {
+   "fixed": 0.1423611111111111,
+   "kept": 0.6701388888888888,
+   "invented": 0.0,
+   "word_errors": 0.05
+  }
+ },
+ "audio x1.5, layers 6-11": {
+  "calibration": {
+   "fixed": 0.125,
+   "kept": 0.6875,
+   "invented": 0.0,
+   "word_errors": 0.04894366197183098
+  },
+  "test": {
+   "fixed": 0.09583333333333334,
+   "kept": 0.7270833333333333,
+   "invented": 0.008333333333333333,
+   "word_errors": 0.05860655737704918
+  }
+ },
+ "audio x2.0, layers 6-11": {
+  "calibration": {
+   "fixed": 0.07291666666666667,
+   "kept": 0.7256944444444444,
+   "invented": 0.024305555555555556,
+   "word_errors": 0.05176056338028169
+  },
+  "test": {
+   "fixed": 0.0875,
+   "kept": 0.6958333333333333,
+   "invented": 0.0125,
+   "word_errors": 0.06905737704918033
+  }
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "Steer(layer=0, strength=0.5)": {
+  "toward_mistakes": 5.455915298702152e-05,
+  "hearing": 0.0008645829641151792
+ },
+ "Steer(layer=0, strength=1.0)": {
+  "toward_mistakes": 0.0007139616128468695,
+  "hearing": 0.0015778647114830235
+ },
+ "Steer(layer=0, strength=2.0)": {
+  "toward_mistakes": 0.003853362260593407,
+  "hearing": 0.002625536380542748
+ },
+ "Steer(layer=0, strength=4.0)": {
+  "toward_mistakes": 0.01776720707615187,
+  "hearing": 0.003667382316456802
+ },
+ "remove the direction, layer 0": {
+  "toward_mistakes": 0.03385811030036834,
+  "hearing": 0.009219541938769282
+ },
+ "Steer(layer=1, strength=0.5)": {
+  "toward_mistakes": 0.002444506933291457,
+  "hearing": 0.007478064546982743
+ },
+ "Steer(layer=1, strength=1.0)": {
+  "toward_mistakes": 0.005409317711988493,
+  "hearing": 0.01477679361899753
+ },
+ "Steer(layer=1, strength=2.0)": {
+  "toward_mistakes": 0.012941288244392446,
+  "hearing": 0.028924551895923578
+ },
+ "Steer(layer=1, strength=4.0)": {
+  "toward_mistakes": 0.034822015298737075,
+  "hearing": 0.056221592757437655
+ },
+ "remove the direction, layer 1": {
+  "toward_mistakes": 0.04297780183454325,
+  "hearing": 0.003019776816169717
+ },
+ "Steer(layer=2, strength=0.5)": {
+  "toward_mistakes": 0.0022807009518146515,
+  "hearing": 0.007696345862415299
+ },
+ "Steer(layer=2, strength=1.0)": {
+  "toward_mistakes": 0.0051137490404973285,
+  "hearing": 0.015110641717911655
+ },
+ "Steer(layer=2, strength=2.0)": {
+  "toward_mistakes": 0.012473299892412193,
+  "hearing": 0.02924727710584829
+ },
+ "Steer(layer=2, strength=4.0)": {
+  "toward_mistakes": 0.03438342548906803,
+  "hearing": 0.05605392427080247
+ },
+ "remove the direction, layer 2": {
+  "toward_mistakes": 0.09459917081726932,
+  "hearing": 0.026712463961707122
+ },
+ "Steer(layer=3, strength=0.5)": {
+  "toward_mistakes": 0.005646646643678199,
+  "hearing": 0.012695496901870662
+ },
+ "Steer(layer=3, strength=1.0)": {
+  "toward_mistakes": 0.011902182052532684,
+  "hearing": 0.025140057421393358
+ },
+ "Steer(layer=3, strength=2.0)": {
+  "toward_mistakes": 0.02643751063280586,
+  "hearing": 0.04942770923177431
+ },
+ "Steer(layer=3, strength=4.0)": {
+  "toward_mistakes": 0.06501744128763587,
+  "hearing": 0.096882061204977
+ },
+ "remove the direction, layer 3": {
+  "toward_mistakes": 0.11936462918917279,
+  "hearing": 0.05759671827157398
+ },
+ "Steer(layer=4, strength=0.5)": {
+  "toward_mistakes": 0.01793977825178006,
+  "hearing": 0.006811842736271778
+ },
+ "Steer(layer=4, strength=1.0)": {
+  "toward_mistakes": 0.0372508948461876,
+  "hearing": 0.013613439475496314
+ },
+ "Steer(layer=4, strength=2.0)": {
+  "toward_mistakes": 0.08079570242100242,
+  "hearing": 0.027272297690312364
+ },
+ "Steer(layer=4, strength=4.0)": {
+  "toward_mistakes": 0.19497187207970335,
+  "hearing": 0.05440411902964115
+ },
+ "remove the direction, layer 4": {
+  "toward_mistakes": 0.6258491590205164,
+  "hearing": 0.07261998765170574
+ },
+ "Steer(layer=5, strength=0.5)": {
+  "toward_mistakes": 0.045211528117457433,
+  "hearing": -0.016278886753651634
+ },
+ "Steer(layer=5, strength=1.0)": {
+  "toward_mistakes": 0.09586812928318933,
+  "hearing": -0.033817059050003984
+ },
+ "Steer(layer=5, strength=2.0)": {
+  "toward_mistakes": 0.21932326153748516,
+  "hearing": -0.0762577017562256
+ },
+ "Steer(layer=5, strength=4.0)": {
+  "toward_mistakes": 0.5830013592623997,
+  "hearing": -0.23379147984087378
+ },
+ "remove the direction, layer 5": {
+  "toward_mistakes": -0.7805276984969782,
+  "hearing": 0.27411532815959827
+ },
+ "Steer(layer=6, strength=0.5)": {
+  "toward_mistakes": 0.1206428696297932,
+  "hearing": -0.030719312735729254
+ },
+ "Steer(layer=6, strength=1.0)": {
+  "toward_mistakes": 0.24861292954948144,
+  "hearing": -0.06732364412810998
+ },
+ "Steer(layer=6, strength=2.0)": {
+  "toward_mistakes": 0.5198958369178901,
+  "hearing": -0.15909677888784035
+ },
+ "Steer(layer=6, strength=4.0)": {
+  "toward_mistakes": 1.0365823078900576,
+  "hearing": -0.3701022356334658
+ },
+ "remove the direction, layer 6": {
+  "toward_mistakes": -1.0927051537566719,
+  "hearing": 0.1430283635854721
+ },
+ "Steer(layer=7, strength=0.5)": {
+  "toward_mistakes": 0.12430927219490151,
+  "hearing": -0.015302998531195655
+ },
+ "Steer(layer=7, strength=1.0)": {
+  "toward_mistakes": 0.25535215168363523,
+  "hearing": -0.03502494365804676
+ },
+ "Steer(layer=7, strength=2.0)": {
+  "toward_mistakes": 0.53389158927732,
+  "hearing": -0.09190392908122735
+ },
+ "Steer(layer=7, strength=4.0)": {
+  "toward_mistakes": 1.1147938542481923,
+  "hearing": -0.2889411708133087
+ },
+ "remove the direction, layer 7": {
+  "toward_mistakes": -0.4211872412512703,
+  "hearing": -0.04906045169466022
+ },
+ "Steer(layer=8, strength=0.5)": {
+  "toward_mistakes": 0.09572120072940926,
+  "hearing": -0.032397307662499486
+ },
+ "Steer(layer=8, strength=1.0)": {
+  "toward_mistakes": 0.19016076376040747,
+  "hearing": -0.06767794241507818
+ },
+ "Steer(layer=8, strength=2.0)": {
+  "toward_mistakes": 0.37365531776514294,
+  "hearing": -0.14555456882549667
+ },
+ "Steer(layer=8, strength=4.0)": {
+  "toward_mistakes": 0.7082284148782483,
+  "hearing": -0.3166793313705254
+ },
+ "remove the direction, layer 8": {
+  "toward_mistakes": 0.028688920868767287,
+  "hearing": -0.05260294013553146
+ },
+ "Steer(layer=9, strength=0.5)": {
+  "toward_mistakes": 0.018190893861981916,
+  "hearing": -0.034593837128745086
+ },
+ "Steer(layer=9, strength=1.0)": {
+  "toward_mistakes": 0.03630269939700703,
+  "hearing": -0.06919176338447386
+ },
+ "Steer(layer=9, strength=2.0)": {
+  "toward_mistakes": 0.07210118075211769,
+  "hearing": -0.1378940824005328
+ },
+ "Steer(layer=9, strength=4.0)": {
+  "toward_mistakes": 0.13973755968941548,
+  "hearing": -0.2693204813533354
+ },
+ "remove the direction, layer 9": {
+  "toward_mistakes": -0.023850577986903154,
+  "hearing": -0.02216589078307063
+ },
+ "Steer(layer=10, strength=0.5)": {
+  "toward_mistakes": -0.0019441348397073455,
+  "hearing": -0.030303475136557623
+ },
+ "Steer(layer=10, strength=1.0)": {
+  "toward_mistakes": -0.0036859344691042573,
+  "hearing": -0.06121657436920547
+ },
+ "Steer(layer=10, strength=2.0)": {
+  "toward_mistakes": -0.006660791941815347,
+  "hearing": -0.12434811993605521
+ },
+ "Steer(layer=10, strength=4.0)": {
+  "toward_mistakes": -0.012095178994867783,
+  "hearing": -0.251163816286458
+ },
+ "remove the direction, layer 10": {
+  "toward_mistakes": -0.04606708987719488,
+  "hearing": 0.09631238112019158
+ },
+ "Steer(layer=11, strength=0.5)": {
+  "toward_mistakes": -0.01974438110159582,
+  "hearing": 0.004851783522301645
+ },
+ "Steer(layer=11, strength=1.0)": {
+  "toward_mistakes": -0.03972652927041098,
+  "hearing": 0.0081625742216902
+ },
+ "Steer(layer=11, strength=2.0)": {
+  "toward_mistakes": -0.08027898251182553,
+  "hearing": 0.010399386493696205
+ },
+ "Steer(layer=11, strength=4.0)": {
+  "toward_mistakes": -0.1624070985449686,
+  "hearing": -0.00101668470435623
+ },
+ "remove the direction, layer 11": {
+  "toward_mistakes": 0.09689154372447062,
+  "hearing": -0.12338560840321922
+ }
+}

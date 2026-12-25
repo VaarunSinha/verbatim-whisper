@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verbatim-whisper"
+version = "0.1.0"
+description = "Training-free surgery that makes Whisper silently correct a speaker's grammar less often"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.26", "openai-whisper==20250625", "torch>=2.4"]
+
+[project.optional-dependencies]
+dev = ["matplotlib>=3.8", "mypy>=1.10", "pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+verbatim-whisper = "verbatim_whisper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+verbatim_whisper = ["assets/*.npz", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+files = ["src", "data", "experiments"]
+warn_return_any = false  # whisper has no type hints
+
+[[tool.mypy.overrides]]
+module = ["whisper.*"]
+ignore_missing_imports = true

@@ -1,0 +1,70 @@
+{
+ "practice": {
+  "untouched": {
+   "fixed": 0.15625,
+   "kept": 0.6388888888888888,
+   "invented": 0.0,
+   "word_errors": 0.05176056338028169
+  },
+  "full design": {
+   "fixed": 0.059027777777777776,
+   "kept": 0.7430555555555556,
+   "invented": 0.024305555555555556,
+   "word_errors": 0.05457746478873239
+  },
+  "without the muted MLP": {
+   "fixed": 0.0763888888888889,
+   "kept": 0.7430555555555556,
+   "invented": 0.017361111111111112,
+   "word_errors": 0.05
+  },
+  "without the audio boost": {
+   "fixed": 0.09375,
+   "kept": 0.7222222222222222,
+   "invented": 0.003472222222222222,
+   "word_errors": 0.05352112676056338
+  },
+  "without steering": {
+   "fixed": 0.05555555555555555,
+   "kept": 0.75,
+   "invented": 0.024305555555555556,
+   "word_errors": 0.054225352112676053
+  },
+  "without habit removal": {
+   "fixed": 0.06944444444444445,
+   "kept": 0.7430555555555556,
+   "invented": 0.020833333333333332,
+   "word_errors": 0.049647887323943665
+  },
+  "without any surgery": {
+   "fixed": 0.1423611111111111,
+   "kept": 0.65625,
+   "invented": 0.0,
+   "word_errors": 0.05528169014084507
+  },
+  "MLP 6 instead of 9": {
+   "fixed": 0.06597222222222222,
+   "kept": 0.7465277777777778,
+   "invented": 0.020833333333333332,
+   "word_errors": 0.05316901408450704
+  },
+  "MLP 7 instead of 9": {
+   "fixed": 0.06944444444444445,
+   "kept": 0.75,
+   "invented": 0.017361111111111112,
+   "word_errors": 0.04929577464788732
+  },
+  "MLP 8 instead of 9": {
+   "fixed": 0.0798611111111111,
+   "kept": 0.7291666666666666,
+   "invented": 0.013888888888888888,
+   "word_errors": 0.05176056338028169
+  },
+  "MLP 10 instead of 9": {
+   "fixed": 0.0763888888888889,
+   "kept": 0.7048611111111112,
+   "invented": 0.03125,
+   "word_errors": 0.059154929577464786
+  }
+ }
+}

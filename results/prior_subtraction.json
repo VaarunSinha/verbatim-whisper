@@ -1,0 +1,230 @@
+{
+ "untouched": {
+  "calibration": {
+   "fixed": 0.15625,
+   "kept": 0.6388888888888888,
+   "invented": 0.0,
+   "word_errors": 0.05176056338028169
+  },
+  "test": {
+   "fixed": 0.13541666666666666,
+   "kept": 0.6770833333333334,
+   "invented": 0.0020833333333333333,
+   "word_errors": 0.05901639344262295
+  }
+ },
+ "every token, 0.1": {
+  "calibration": {
+   "fixed": 0.14930555555555555,
+   "kept": 0.6493055555555556,
+   "invented": 0.0,
+   "word_errors": 0.05140845070422535
+  },
+  "test": {
+   "fixed": 0.11666666666666667,
+   "kept": 0.7,
+   "invented": 0.004166666666666667,
+   "word_errors": 0.060655737704918035
+  }
+ },
+ "every token, 0.2": {
+  "calibration": {
+   "fixed": 0.1388888888888889,
+   "kept": 0.65625,
+   "invented": 0.0,
+   "word_errors": 0.05316901408450704
+  },
+  "test": {
+   "fixed": 0.11875,
+   "kept": 0.6916666666666667,
+   "invented": 0.008333333333333333,
+   "word_errors": 0.06352459016393443
+  }
+ },
+ "every token, 0.3": {
+  "calibration": {
+   "fixed": 0.125,
+   "kept": 0.6666666666666666,
+   "invented": 0.0,
+   "word_errors": 0.05563380281690141
+  },
+  "test": {
+   "fixed": 0.10208333333333333,
+   "kept": 0.7,
+   "invented": 0.0125,
+   "word_errors": 0.06577868852459016
+  }
+ },
+ "every token, 0.4": {
+  "calibration": {
+   "fixed": 0.11805555555555555,
+   "kept": 0.6736111111111112,
+   "invented": 0.0,
+   "word_errors": 0.06690140845070422
+  },
+  "test": {
+   "fixed": 0.09166666666666666,
+   "kept": 0.6895833333333333,
+   "invented": 0.020833333333333332,
+   "word_errors": 0.07766393442622951
+  }
+ },
+ "every token, 0.5": {
+  "calibration": {
+   "fixed": 0.1111111111111111,
+   "kept": 0.6666666666666666,
+   "invented": 0.0,
+   "word_errors": 0.0778169014084507
+  },
+  "test": {
+   "fixed": 0.07916666666666666,
+   "kept": 0.6875,
+   "invented": 0.022916666666666665,
+   "word_errors": 0.09057377049180328
+  }
+ },
+ "every token, 0.6": {
+  "calibration": {
+   "fixed": 0.1111111111111111,
+   "kept": 0.6493055555555556,
+   "invented": 0.0,
+   "word_errors": 0.10704225352112676
+  },
+  "test": {
+   "fixed": 0.07083333333333333,
+   "kept": 0.6666666666666666,
+   "invented": 0.03125,
+   "word_errors": 0.1415983606557377
+  }
+ },
+ "every token, 0.7": {
+  "calibration": {
+   "fixed": 0.09375,
+   "kept": 0.6145833333333334,
+   "invented": 0.006944444444444444,
+   "word_errors": 0.34894366197183097
+  }
+ },
+ "every token, 0.8": {
+  "calibration": {
+   "fixed": 0.05555555555555555,
+   "kept": 0.5347222222222222,
+   "invented": 0.041666666666666664,
+   "word_errors": 0.8802816901408451
+  }
+ },
+ "every token, 0.9": {
+  "calibration": {
+   "fixed": 0.052083333333333336,
+   "kept": 0.5,
+   "invented": 0.059027777777777776,
+   "word_errors": 1.1464788732394366
+  }
+ },
+ "every token, 1.0": {
+  "calibration": {
+   "fixed": 0.034722222222222224,
+   "kept": 0.4791666666666667,
+   "invented": 0.0625,
+   "word_errors": 1.2598591549295775
+  }
+ },
+ "words only, 0.1": {
+  "calibration": {
+   "fixed": 0.14930555555555555,
+   "kept": 0.6493055555555556,
+   "invented": 0.0,
+   "word_errors": 0.05140845070422535
+  },
+  "test": {
+   "fixed": 0.11666666666666667,
+   "kept": 0.7,
+   "invented": 0.004166666666666667,
+   "word_errors": 0.060655737704918035
+  }
+ },
+ "words only, 0.2": {
+  "calibration": {
+   "fixed": 0.1388888888888889,
+   "kept": 0.65625,
+   "invented": 0.0,
+   "word_errors": 0.05352112676056338
+  }
+ },
+ "words only, 0.3": {
+  "calibration": {
+   "fixed": 0.125,
+   "kept": 0.6666666666666666,
+   "invented": 0.0,
+   "word_errors": 0.05563380281690141
+  },
+  "test": {
+   "fixed": 0.10208333333333333,
+   "kept": 0.7,
+   "invented": 0.0125,
+   "word_errors": 0.06577868852459016
+  }
+ },
+ "words only, 0.4": {
+  "calibration": {
+   "fixed": 0.11805555555555555,
+   "kept": 0.6736111111111112,
+   "invented": 0.0,
+   "word_errors": 0.06338028169014084
+  },
+  "test": {
+   "fixed": 0.09166666666666666,
+   "kept": 0.6916666666666667,
+   "invented": 0.020833333333333332,
+   "word_errors": 0.07643442622950819
+  }
+ },
+ "words only, 0.5": {
+  "calibration": {
+   "fixed": 0.1111111111111111,
+   "kept": 0.6666666666666666,
+   "invented": 0.0,
+   "word_errors": 0.07077464788732395
+  }
+ },
+ "words only, 0.6": {
+  "calibration": {
+   "fixed": 0.1111111111111111,
+   "kept": 0.6493055555555556,
+   "invented": 0.0,
+   "word_errors": 0.07887323943661972
+  }
+ },
+ "words only, 0.7": {
+  "calibration": {
+   "fixed": 0.10416666666666667,
+   "kept": 0.65625,
+   "invented": 0.010416666666666666,
+   "word_errors": 0.09859154929577464
+  }
+ },
+ "words only, 0.8": {
+  "calibration": {
+   "fixed": 0.08680555555555555,
+   "kept": 0.6215277777777778,
+   "invented": 0.034722222222222224,
+   "word_errors": 0.13274647887323943
+  }
+ },
+ "words only, 0.9": {
+  "calibration": {
+   "fixed": 0.0798611111111111,
+   "kept": 0.5972222222222222,
+   "invented": 0.05555555555555555,
+   "word_errors": 0.1841549295774648
+  }
+ },
+ "words only, 1.0": {
+  "calibration": {
+   "fixed": 0.05555555555555555,
+   "kept": 0.5555555555555556,
+   "invented": 0.07291666666666667,
+   "word_errors": 0.23591549295774647
+  }
+ }
+}
