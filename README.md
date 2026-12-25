@@ -14,6 +14,8 @@
 
 <sub>Real outputs from practice clips in computer voices, picked to show the effect. It does not always work: see the numbers below.</sub>
 
+**[Watch the 59-second demo](https://github.com/VaarunSinha/say-what/blob/main/docs/demo.mp4)**: the game this was built for, and how the surgery works.
+
 For captions, a silent correction is a favour. For a language tutor, it deletes the mistake the learner
 needs to hear about. This project switches off one block of Whisper's decoder and turns up its attention to the
 audio while it runs. No weights change, and it adds no measurable delay.
