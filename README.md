@@ -6,6 +6,8 @@
 
 **Whisper fixes your grammar without telling you. This makes it do that less, with no training.**
 
+_Built for [Praktika.ai](https://praktika.ai) as a fun contribution. An independent project, not affiliated with Praktika._
+
 | Spoken | Whisper `small.en` | After surgery |
 |---|---|---|
 | Yesterday I **walk** to the office. | Yesterday I **walked** to the office. | Yesterday I **walk** to the office. |
